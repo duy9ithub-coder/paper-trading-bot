@@ -1,0 +1,3 @@
+mode,strategy,entry_ts,entry_price,exit_ts,exit_price,qty,pnl,reason
+GOOGL-MAIN,SMA_CORE,1675296000,104.8,1675814400,99.56,381.669556,-2078.0,stop-loss
+GOOGL-MAIN,SMA_CORE,1690848000,129.55,1692576000,125.98,302.351342,-1155.47,donchian-exit

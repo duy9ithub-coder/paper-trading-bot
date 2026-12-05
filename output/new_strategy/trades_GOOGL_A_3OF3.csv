@@ -1,0 +1,2 @@
+mode,strategy,entry_ts,entry_price,exit_ts,exit_price,qty,pnl,reason
+GOOGL-A_3OF3,ENSEMBLE,1730160000,166.56,1730419200,168.88,240.153122,477.49,trailing-atr

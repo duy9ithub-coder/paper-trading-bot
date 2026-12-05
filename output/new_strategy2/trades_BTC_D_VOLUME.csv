@@ -1,0 +1,3 @@
+mode,strategy,entry_ts,entry_price,exit_ts,exit_price,qty,pnl,reason
+BTC-D_VOLUME,SMA_CORE,1792371600,82302.44,1792404000,82128.43,0.486012,-164.49,trailing-atr
+BTC-D_VOLUME,SMA_CORE,1793138400,80913.37,1793188800,80914.91,0.493543,-79.11,trailing-atr

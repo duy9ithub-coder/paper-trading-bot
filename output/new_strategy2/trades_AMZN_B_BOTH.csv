@@ -1,0 +1,2 @@
+mode,strategy,entry_ts,entry_price,exit_ts,exit_price,qty,pnl,reason
+AMZN-B_BOTH,SMA_CORE,1776211200,249.25,1779235200,260.05,160.481444,1651.47,donchian-exit

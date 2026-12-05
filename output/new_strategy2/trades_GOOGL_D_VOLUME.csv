@@ -1,0 +1,2 @@
+mode,strategy,entry_ts,entry_price,exit_ts,exit_price,qty,pnl,reason
+GOOGL-D_VOLUME,SMA_CORE,1675296000,104.8,1675814400,99.56,381.669556,-2078.0,stop-loss

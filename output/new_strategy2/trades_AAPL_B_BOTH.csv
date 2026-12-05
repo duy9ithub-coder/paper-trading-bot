@@ -1,0 +1,2 @@
+mode,strategy,entry_ts,entry_price,exit_ts,exit_price,qty,pnl,reason
+AAPL-B_BOTH,SMA_CORE,1733443200,240.98,1735862400,241.42,165.991083,-5.98,donchian-exit

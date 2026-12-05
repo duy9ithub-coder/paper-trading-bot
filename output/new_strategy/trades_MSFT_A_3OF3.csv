@@ -1,0 +1,2 @@
+mode,strategy,entry_ts,entry_price,exit_ts,exit_price,qty,pnl,reason
+MSFT-A_3OF3,ENSEMBLE,1737590400,435.16,1738195200,412.29,91.92091,-2180.16,stop-loss

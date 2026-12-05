@@ -1,0 +1,2 @@
+mode,strategy,entry_ts,entry_price,exit_ts,exit_price,qty,pnl,reason
+GOOGL-B_BOTH,SMA_CORE,1675382400,101.96,1675900800,96.86,392.31148,-2078.0,stop-loss

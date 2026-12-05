@@ -1,0 +1,2060 @@
+{
+  "meta": {
+    "question": "Co chien luoc solo (don le, khong ensemble, khong phai cua bai Topic 4) nao thang MA Crossover SMA 20/50 plain khong?",
+    "ichimoku_chosen": "Ung vien 5 chon ICHIMOKU (khong dung phuong an Stochastic du phong).",
+    "candidates": {
+      "DONCHIAN": "Turtle: close pha dinh 20 nen truoc -> vao; close pha day 10 nen truoc -> ra",
+      "SUPERTREND": "ATR(10) x 3: Supertrend chuyen len -> vao; chuyen xuong -> ra",
+      "TSMOM": "ROC(60) cat len qua 0 -> vao; cat xuong qua 0 -> ra",
+      "KELTNER": "Close pha dai tren EMA20 + 2*ATR10 -> vao; close duoi EMA20 -> ra",
+      "ICHIMOKU": "Close pha len tren may + Tenkan > Kijun -> vao; close duoi may hoac Tenkan cat xuong Kijun -> ra"
+    },
+    "hard_stop_rule": "Donchian va Supertrend co co che thoat rieng -> tat stop cung 5% (sizing/phi giu nguyen); TSMOM/Keltner/Ichimoku giu stop cung nhu MA plain.",
+    "assumptions": {
+      "start_equity": 100000.0,
+      "fee_pct_per_side": 0.1,
+      "risk_pct_per_trade": 2.0,
+      "stop_loss_pct_for_sizing": 5.0,
+      "execution": "signal at close of bar i, fill at open of bar i+1",
+      "long_only": true,
+      "params": "mac dinh kinh dien, khong tinh chinh",
+      "btc_timeframe": "1h aggregated from 1m (same frame as ensemble v1/v2; merged BTC MA plain is 1m — different frame, not comparable)",
+      "bars_per_year": {
+        "stocks_daily": 252,
+        "btc_1h": 8760
+      },
+      "split_ts": 1714521600,
+      "split_note": "Hai nua cua so co phieu cat tai 2024-05-01 UTC; chi bao tinh tren toan bo lich su (khong lanh warm-up), von khoi diem lai 100k moi nua."
+    },
+    "ma_plain_reference_merged": {
+      "BTC": {
+        "total_return_pct": -54.15,
+        "max_drawdown_pct": -54.15,
+        "sharpe": -48.14,
+        "sortino": -44.94,
+        "profit_factor": 0.15,
+        "trades": 827,
+        "win_rate_pct": 10.64,
+        "exposure_pct": 47.91
+      },
+      "AAPL": {
+        "total_return_pct": 6.16,
+        "max_drawdown_pct": -12.41,
+        "sharpe": 0.22,
+        "sortino": 0.2,
+        "profit_factor": 1.32,
+        "trades": 16,
+        "win_rate_pct": 25.0,
+        "exposure_pct": 40.24
+      },
+      "MSFT": {
+        "total_return_pct": -7.46,
+        "max_drawdown_pct": -11.34,
+        "sharpe": -0.26,
+        "sortino": -0.22,
+        "profit_factor": 0.64,
+        "trades": 13,
+        "win_rate_pct": 23.08,
+        "exposure_pct": 34.9
+      },
+      "NVDA": {
+        "total_return_pct": 54.54,
+        "max_drawdown_pct": -15.81,
+        "sharpe": 0.69,
+        "sortino": 0.75,
+        "profit_factor": 3.54,
+        "trades": 14,
+        "win_rate_pct": 35.71,
+        "exposure_pct": 39.84
+      },
+      "AMZN": {
+        "total_return_pct": 5.14,
+        "max_drawdown_pct": -10.96,
+        "sharpe": 0.17,
+        "sortino": 0.16,
+        "profit_factor": 1.25,
+        "trades": 13,
+        "win_rate_pct": 30.77,
+        "exposure_pct": 38.49
+      },
+      "GOOGL": {
+        "total_return_pct": 28.4,
+        "max_drawdown_pct": -11.58,
+        "sharpe": 0.59,
+        "sortino": 0.63,
+        "profit_factor": 2.58,
+        "trades": 14,
+        "win_rate_pct": 35.71,
+        "exposure_pct": 48.61
+      },
+      "PORTFOLIO": {
+        "total_return_pct": 17.36,
+        "max_drawdown_pct": -8.55,
+        "sharpe": 0.59,
+        "sortino": 0.7,
+        "profit_factor": 1.87,
+        "trades": 70,
+        "win_rate_pct": 30.0,
+        "exposure_pct": 40.41
+      }
+    },
+    "verification_lab_ma_vs_merged": {
+      "AAPL": {
+        "lab_ma": {
+          "total_return_pct": 6.16,
+          "max_drawdown_pct": -12.41,
+          "sharpe": 0.22,
+          "sortino": 0.2,
+          "profit_factor": 1.32,
+          "trades": 16,
+          "win_rate_pct": 25.0,
+          "exposure_pct": 40.24,
+          "total_fees_usd": 1251.18
+        },
+        "merged_ma_plain": {
+          "total_return_pct": 6.16,
+          "max_drawdown_pct": -12.41,
+          "sharpe": 0.22,
+          "sortino": 0.2,
+          "profit_factor": 1.32,
+          "trades": 16,
+          "win_rate_pct": 25.0,
+          "exposure_pct": 40.24
+        },
+        "match": true
+      },
+      "MSFT": {
+        "lab_ma": {
+          "total_return_pct": -7.46,
+          "max_drawdown_pct": -11.34,
+          "sharpe": -0.26,
+          "sortino": -0.22,
+          "profit_factor": 0.64,
+          "trades": 13,
+          "win_rate_pct": 23.08,
+          "exposure_pct": 34.9,
+          "total_fees_usd": 969.61
+        },
+        "merged_ma_plain": {
+          "total_return_pct": -7.46,
+          "max_drawdown_pct": -11.34,
+          "sharpe": -0.26,
+          "sortino": -0.22,
+          "profit_factor": 0.64,
+          "trades": 13,
+          "win_rate_pct": 23.08,
+          "exposure_pct": 34.9
+        },
+        "match": true
+      },
+      "NVDA": {
+        "lab_ma": {
+          "total_return_pct": 54.54,
+          "max_drawdown_pct": -15.81,
+          "sharpe": 0.69,
+          "sortino": 0.75,
+          "profit_factor": 3.54,
+          "trades": 14,
+          "win_rate_pct": 35.71,
+          "exposure_pct": 39.84,
+          "total_fees_usd": 1550.78
+        },
+        "merged_ma_plain": {
+          "total_return_pct": 54.54,
+          "max_drawdown_pct": -15.81,
+          "sharpe": 0.69,
+          "sortino": 0.75,
+          "profit_factor": 3.54,
+          "trades": 14,
+          "win_rate_pct": 35.71,
+          "exposure_pct": 39.84
+        },
+        "match": true
+      },
+      "AMZN": {
+        "lab_ma": {
+          "total_return_pct": 5.14,
+          "max_drawdown_pct": -10.96,
+          "sharpe": 0.17,
+          "sortino": 0.16,
+          "profit_factor": 1.25,
+          "trades": 13,
+          "win_rate_pct": 30.77,
+          "exposure_pct": 38.49,
+          "total_fees_usd": 1110.63
+        },
+        "merged_ma_plain": {
+          "total_return_pct": 5.14,
+          "max_drawdown_pct": -10.96,
+          "sharpe": 0.17,
+          "sortino": 0.16,
+          "profit_factor": 1.25,
+          "trades": 13,
+          "win_rate_pct": 30.77,
+          "exposure_pct": 38.49
+        },
+        "match": true
+      },
+      "GOOGL": {
+        "lab_ma": {
+          "total_return_pct": 28.4,
+          "max_drawdown_pct": -11.58,
+          "sharpe": 0.59,
+          "sortino": 0.63,
+          "profit_factor": 2.58,
+          "trades": 14,
+          "win_rate_pct": 35.71,
+          "exposure_pct": 48.61,
+          "total_fees_usd": 1178.37
+        },
+        "merged_ma_plain": {
+          "total_return_pct": 28.4,
+          "max_drawdown_pct": -11.58,
+          "sharpe": 0.59,
+          "sortino": 0.63,
+          "profit_factor": 2.58,
+          "trades": 14,
+          "win_rate_pct": 35.71,
+          "exposure_pct": 48.61
+        },
+        "match": true
+      }
+    },
+    "symbols_beating_ma_full_window": {
+      "DONCHIAN": 3,
+      "SUPERTREND": 3,
+      "TSMOM": 4,
+      "KELTNER": 3,
+      "ICHIMOKU": 2
+    }
+  },
+  "assets": {
+    "BTC": {
+      "timeframe": "1h (gop tu 1m)",
+      "bars": 1128,
+      "from": "2026-10-08T00:00:00Z",
+      "to": "2026-11-23T23:00:00Z",
+      "benchmark_pct": -26.43,
+      "ma_plain_merged": {
+        "total_return_pct": -54.15,
+        "max_drawdown_pct": -54.15,
+        "sharpe": -48.14,
+        "sortino": -44.94,
+        "profit_factor": 0.15,
+        "trades": 827,
+        "win_rate_pct": 10.64,
+        "exposure_pct": 47.91
+      },
+      "candidates": {
+        "DONCHIAN": {
+          "total_return_pct": -3.72,
+          "max_drawdown_pct": -4.09,
+          "sharpe": -3.72,
+          "sortino": -3.19,
+          "profit_factor": 0.12,
+          "trades": 13,
+          "win_rate_pct": 23.08,
+          "exposure_pct": 27.75,
+          "total_fees_usd": 1017.05
+        },
+        "SUPERTREND": {
+          "total_return_pct": -5.13,
+          "max_drawdown_pct": -7.24,
+          "sharpe": -3.65,
+          "sortino": -3.36,
+          "profit_factor": 0.24,
+          "trades": 14,
+          "win_rate_pct": 14.29,
+          "exposure_pct": 37.59,
+          "total_fees_usd": 1085.96
+        },
+        "TSMOM": {
+          "total_return_pct": -7.23,
+          "max_drawdown_pct": -7.62,
+          "sharpe": -6.02,
+          "sortino": -3.93,
+          "profit_factor": 0.06,
+          "trades": 28,
+          "win_rate_pct": 14.29,
+          "exposure_pct": 26.42,
+          "total_fees_usd": 2173.83
+        },
+        "KELTNER": {
+          "total_return_pct": -4.38,
+          "max_drawdown_pct": -4.64,
+          "sharpe": -6.36,
+          "sortino": -2.41,
+          "profit_factor": 0.02,
+          "trades": 9,
+          "win_rate_pct": 11.11,
+          "exposure_pct": 11.26,
+          "total_fees_usd": 706.18
+        },
+        "ICHIMOKU": {
+          "total_return_pct": -2.8,
+          "max_drawdown_pct": -3.67,
+          "sharpe": -3.08,
+          "sortino": -2.04,
+          "profit_factor": 0.24,
+          "trades": 11,
+          "win_rate_pct": 9.09,
+          "exposure_pct": 10.9,
+          "total_fees_usd": 862.21
+        }
+      },
+      "ma_lab_same_frame_1h": {
+        "total_return_pct": -5.48,
+        "max_drawdown_pct": -7.0,
+        "sharpe": -4.56,
+        "sortino": -3.37,
+        "profit_factor": 0.2,
+        "trades": 13,
+        "win_rate_pct": 7.69,
+        "exposure_pct": 26.68,
+        "total_fees_usd": 999.65
+      }
+    },
+    "AAPL": {
+      "timeframe": "1d",
+      "bars": 1255,
+      "from": "2021-11-24T00:00:00Z",
+      "to": "2026-11-24T00:00:00Z",
+      "benchmark_pct": 124.01,
+      "ma_plain_merged": {
+        "total_return_pct": 6.16,
+        "max_drawdown_pct": -12.41,
+        "sharpe": 0.22,
+        "sortino": 0.2,
+        "profit_factor": 1.32,
+        "trades": 16,
+        "win_rate_pct": 25.0,
+        "exposure_pct": 40.24
+      },
+      "candidates": {
+        "DONCHIAN": {
+          "total_return_pct": 18.88,
+          "max_drawdown_pct": -8.03,
+          "sharpe": 0.58,
+          "sortino": 0.59,
+          "profit_factor": 2.07,
+          "trades": 19,
+          "win_rate_pct": 57.89,
+          "exposure_pct": 44.78,
+          "total_fees_usd": 1674.65
+        },
+        "SUPERTREND": {
+          "total_return_pct": 18.91,
+          "max_drawdown_pct": -10.1,
+          "sharpe": 0.5,
+          "sortino": 0.56,
+          "profit_factor": 1.79,
+          "trades": 20,
+          "win_rate_pct": 45.0,
+          "exposure_pct": 56.25,
+          "total_fees_usd": 1705.69
+        },
+        "TSMOM": {
+          "total_return_pct": 26.63,
+          "max_drawdown_pct": -11.39,
+          "sharpe": 0.67,
+          "sortino": 0.71,
+          "profit_factor": 2.61,
+          "trades": 28,
+          "win_rate_pct": 39.29,
+          "exposure_pct": 56.18,
+          "total_fees_usd": 2302.49
+        },
+        "KELTNER": {
+          "total_return_pct": 11.92,
+          "max_drawdown_pct": -7.58,
+          "sharpe": 0.46,
+          "sortino": 0.37,
+          "profit_factor": 1.89,
+          "trades": 16,
+          "win_rate_pct": 56.25,
+          "exposure_pct": 30.92,
+          "total_fees_usd": 1409.91
+        },
+        "ICHIMOKU": {
+          "total_return_pct": 10.42,
+          "max_drawdown_pct": -11.73,
+          "sharpe": 0.43,
+          "sortino": 0.36,
+          "profit_factor": 1.73,
+          "trades": 14,
+          "win_rate_pct": 50.0,
+          "exposure_pct": 24.62,
+          "total_fees_usd": 1171.52
+        }
+      }
+    },
+    "MSFT": {
+      "timeframe": "1d",
+      "bars": 1255,
+      "from": "2021-11-24T00:00:00Z",
+      "to": "2026-11-24T00:00:00Z",
+      "benchmark_pct": 53.0,
+      "ma_plain_merged": {
+        "total_return_pct": -7.46,
+        "max_drawdown_pct": -11.34,
+        "sharpe": -0.26,
+        "sortino": -0.22,
+        "profit_factor": 0.64,
+        "trades": 13,
+        "win_rate_pct": 23.08,
+        "exposure_pct": 34.9
+      },
+      "candidates": {
+        "DONCHIAN": {
+          "total_return_pct": 14.51,
+          "max_drawdown_pct": -10.37,
+          "sharpe": 0.41,
+          "sortino": 0.46,
+          "profit_factor": 1.62,
+          "trades": 20,
+          "win_rate_pct": 35.0,
+          "exposure_pct": 45.58,
+          "total_fees_usd": 1702.03
+        },
+        "SUPERTREND": {
+          "total_return_pct": 17.9,
+          "max_drawdown_pct": -10.3,
+          "sharpe": 0.44,
+          "sortino": 0.48,
+          "profit_factor": 1.66,
+          "trades": 18,
+          "win_rate_pct": 38.89,
+          "exposure_pct": 50.92,
+          "total_fees_usd": 1506.86
+        },
+        "TSMOM": {
+          "total_return_pct": 0.22,
+          "max_drawdown_pct": -14.4,
+          "sharpe": 0.04,
+          "sortino": 0.05,
+          "profit_factor": 1.01,
+          "trades": 38,
+          "win_rate_pct": 31.58,
+          "exposure_pct": 53.86,
+          "total_fees_usd": 3007.7
+        },
+        "KELTNER": {
+          "total_return_pct": 1.18,
+          "max_drawdown_pct": -7.79,
+          "sharpe": 0.07,
+          "sortino": 0.06,
+          "profit_factor": 1.07,
+          "trades": 18,
+          "win_rate_pct": 38.89,
+          "exposure_pct": 25.74,
+          "total_fees_usd": 1429.74
+        },
+        "ICHIMOKU": {
+          "total_return_pct": 1.24,
+          "max_drawdown_pct": -8.87,
+          "sharpe": 0.08,
+          "sortino": 0.06,
+          "profit_factor": 1.08,
+          "trades": 14,
+          "win_rate_pct": 28.57,
+          "exposure_pct": 22.39,
+          "total_fees_usd": 1070.3
+        }
+      }
+    },
+    "NVDA": {
+      "timeframe": "1d",
+      "bars": 1255,
+      "from": "2021-11-24T00:00:00Z",
+      "to": "2026-11-24T00:00:00Z",
+      "benchmark_pct": 377.64,
+      "ma_plain_merged": {
+        "total_return_pct": 54.54,
+        "max_drawdown_pct": -15.81,
+        "sharpe": 0.69,
+        "sortino": 0.75,
+        "profit_factor": 3.54,
+        "trades": 14,
+        "win_rate_pct": 35.71,
+        "exposure_pct": 39.84
+      },
+      "candidates": {
+        "DONCHIAN": {
+          "total_return_pct": 60.05,
+          "max_drawdown_pct": -17.55,
+          "sharpe": 0.73,
+          "sortino": 0.88,
+          "profit_factor": 1.85,
+          "trades": 22,
+          "win_rate_pct": 36.36,
+          "exposure_pct": 45.1,
+          "total_fees_usd": 2675.82
+        },
+        "SUPERTREND": {
+          "total_return_pct": 117.3,
+          "max_drawdown_pct": -17.16,
+          "sharpe": 1.03,
+          "sortino": 1.38,
+          "profit_factor": 2.95,
+          "trades": 18,
+          "win_rate_pct": 44.44,
+          "exposure_pct": 54.26,
+          "total_fees_usd": 2520.8
+        },
+        "TSMOM": {
+          "total_return_pct": 59.99,
+          "max_drawdown_pct": -19.43,
+          "sharpe": 0.71,
+          "sortino": 0.71,
+          "profit_factor": 2.34,
+          "trades": 32,
+          "win_rate_pct": 46.88,
+          "exposure_pct": 42.95,
+          "total_fees_usd": 3731.94
+        },
+        "KELTNER": {
+          "total_return_pct": 63.38,
+          "max_drawdown_pct": -9.23,
+          "sharpe": 0.94,
+          "sortino": 1.04,
+          "profit_factor": 3.01,
+          "trades": 21,
+          "win_rate_pct": 42.86,
+          "exposure_pct": 30.6,
+          "total_fees_usd": 2245.41
+        },
+        "ICHIMOKU": {
+          "total_return_pct": 10.39,
+          "max_drawdown_pct": -16.22,
+          "sharpe": 0.31,
+          "sortino": 0.18,
+          "profit_factor": 1.52,
+          "trades": 12,
+          "win_rate_pct": 33.33,
+          "exposure_pct": 14.5,
+          "total_fees_usd": 934.98
+        }
+      }
+    },
+    "AMZN": {
+      "timeframe": "1d",
+      "bars": 1255,
+      "from": "2021-11-24T00:00:00Z",
+      "to": "2026-11-24T00:00:00Z",
+      "benchmark_pct": 40.93,
+      "ma_plain_merged": {
+        "total_return_pct": 5.14,
+        "max_drawdown_pct": -10.96,
+        "sharpe": 0.17,
+        "sortino": 0.16,
+        "profit_factor": 1.25,
+        "trades": 13,
+        "win_rate_pct": 30.77,
+        "exposure_pct": 38.49
+      },
+      "candidates": {
+        "DONCHIAN": {
+          "total_return_pct": 0.22,
+          "max_drawdown_pct": -17.76,
+          "sharpe": 0.05,
+          "sortino": 0.05,
+          "profit_factor": 1.01,
+          "trades": 22,
+          "win_rate_pct": 45.45,
+          "exposure_pct": 40.8,
+          "total_fees_usd": 1925.57
+        },
+        "SUPERTREND": {
+          "total_return_pct": 3.59,
+          "max_drawdown_pct": -15.73,
+          "sharpe": 0.12,
+          "sortino": 0.14,
+          "profit_factor": 1.12,
+          "trades": 19,
+          "win_rate_pct": 52.63,
+          "exposure_pct": 54.26,
+          "total_fees_usd": 1600.93
+        },
+        "TSMOM": {
+          "total_return_pct": -7.99,
+          "max_drawdown_pct": -17.91,
+          "sharpe": -0.13,
+          "sortino": -0.14,
+          "profit_factor": 0.79,
+          "trades": 40,
+          "win_rate_pct": 35.0,
+          "exposure_pct": 53.86,
+          "total_fees_usd": 3149.84
+        },
+        "KELTNER": {
+          "total_return_pct": -10.21,
+          "max_drawdown_pct": -13.53,
+          "sharpe": -0.32,
+          "sortino": -0.25,
+          "profit_factor": 0.61,
+          "trades": 23,
+          "win_rate_pct": 26.09,
+          "exposure_pct": 25.5,
+          "total_fees_usd": 1747.4
+        },
+        "ICHIMOKU": {
+          "total_return_pct": -2.99,
+          "max_drawdown_pct": -13.27,
+          "sharpe": -0.08,
+          "sortino": -0.05,
+          "profit_factor": 0.86,
+          "trades": 16,
+          "win_rate_pct": 25.0,
+          "exposure_pct": 19.6,
+          "total_fees_usd": 1327.11
+        }
+      }
+    },
+    "GOOGL": {
+      "timeframe": "1d",
+      "bars": 1255,
+      "from": "2021-11-24T00:00:00Z",
+      "to": "2026-11-24T00:00:00Z",
+      "benchmark_pct": 92.79,
+      "ma_plain_merged": {
+        "total_return_pct": 28.4,
+        "max_drawdown_pct": -11.58,
+        "sharpe": 0.59,
+        "sortino": 0.63,
+        "profit_factor": 2.58,
+        "trades": 14,
+        "win_rate_pct": 35.71,
+        "exposure_pct": 48.61
+      },
+      "candidates": {
+        "DONCHIAN": {
+          "total_return_pct": 0.35,
+          "max_drawdown_pct": -18.27,
+          "sharpe": 0.05,
+          "sortino": 0.05,
+          "profit_factor": 1.01,
+          "trades": 22,
+          "win_rate_pct": 31.82,
+          "exposure_pct": 43.59,
+          "total_fees_usd": 1619.56
+        },
+        "SUPERTREND": {
+          "total_return_pct": 23.32,
+          "max_drawdown_pct": -15.06,
+          "sharpe": 0.48,
+          "sortino": 0.55,
+          "profit_factor": 1.74,
+          "trades": 19,
+          "win_rate_pct": 47.37,
+          "exposure_pct": 56.81,
+          "total_fees_usd": 1522.05
+        },
+        "TSMOM": {
+          "total_return_pct": 33.96,
+          "max_drawdown_pct": -12.79,
+          "sharpe": 0.62,
+          "sortino": 0.69,
+          "profit_factor": 2.56,
+          "trades": 23,
+          "win_rate_pct": 30.43,
+          "exposure_pct": 55.62,
+          "total_fees_usd": 2042.03
+        },
+        "KELTNER": {
+          "total_return_pct": 23.74,
+          "max_drawdown_pct": -6.03,
+          "sharpe": 0.66,
+          "sortino": 0.59,
+          "profit_factor": 2.73,
+          "trades": 15,
+          "win_rate_pct": 46.67,
+          "exposure_pct": 27.33,
+          "total_fees_usd": 1297.1
+        },
+        "ICHIMOKU": {
+          "total_return_pct": -2.53,
+          "max_drawdown_pct": -8.59,
+          "sharpe": -0.07,
+          "sortino": -0.05,
+          "profit_factor": 0.8,
+          "trades": 12,
+          "win_rate_pct": 33.33,
+          "exposure_pct": 17.45,
+          "total_fees_usd": 921.18
+        }
+      }
+    },
+    "PORTFOLIO": {
+      "timeframe": "1d",
+      "bars": 1255,
+      "from": "2021-11-24T00:00:00Z",
+      "to": "2026-11-24T00:00:00Z",
+      "benchmark_pct": 137.67,
+      "ma_plain_merged": {
+        "total_return_pct": 17.36,
+        "max_drawdown_pct": -8.55,
+        "sharpe": 0.59,
+        "sortino": 0.7,
+        "profit_factor": 1.87,
+        "trades": 70,
+        "win_rate_pct": 30.0,
+        "exposure_pct": 40.41
+      },
+      "candidates": {
+        "DONCHIAN": {
+          "total_return_pct": 18.8,
+          "max_drawdown_pct": -7.55,
+          "sharpe": 0.6,
+          "sortino": 0.79,
+          "profit_factor": 1.51,
+          "trades": 105,
+          "win_rate_pct": 40.95,
+          "exposure_pct": 43.97,
+          "total_fees_usd": 1919.53
+        },
+        "SUPERTREND": {
+          "total_return_pct": 36.2,
+          "max_drawdown_pct": -8.75,
+          "sharpe": 0.88,
+          "sortino": 1.26,
+          "profit_factor": 2.05,
+          "trades": 94,
+          "win_rate_pct": 45.74,
+          "exposure_pct": 54.5,
+          "total_fees_usd": 1771.27
+        },
+        "TSMOM": {
+          "total_return_pct": 22.56,
+          "max_drawdown_pct": -10.47,
+          "sharpe": 0.63,
+          "sortino": 0.76,
+          "profit_factor": 1.73,
+          "trades": 161,
+          "win_rate_pct": 36.65,
+          "exposure_pct": 52.49,
+          "total_fees_usd": 2846.8
+        },
+        "KELTNER": {
+          "total_return_pct": 18.0,
+          "max_drawdown_pct": -4.31,
+          "sharpe": 0.78,
+          "sortino": 0.96,
+          "profit_factor": 1.88,
+          "trades": 93,
+          "win_rate_pct": 40.86,
+          "exposure_pct": 28.02,
+          "total_fees_usd": 1625.91
+        },
+        "ICHIMOKU": {
+          "total_return_pct": 3.31,
+          "max_drawdown_pct": -6.7,
+          "sharpe": 0.22,
+          "sortino": 0.21,
+          "profit_factor": 1.2,
+          "trades": 68,
+          "win_rate_pct": 33.82,
+          "exposure_pct": 19.71,
+          "total_fees_usd": 1085.02
+        }
+      }
+    }
+  },
+  "split_window_check": {
+    "DONCHIAN": {
+      "candidate": "DONCHIAN",
+      "halves": {
+        "H1": {
+          "portfolio_candidate": {
+            "total_return_pct": 13.74,
+            "max_drawdown_pct": -7.55,
+            "sharpe": 0.8,
+            "sortino": 1.16,
+            "profit_factor": 2.04,
+            "trades": 48,
+            "win_rate_pct": 39.58,
+            "exposure_pct": 41.54,
+            "total_fees_usd": 782.5
+          },
+          "portfolio_ma_lab": {
+            "total_return_pct": 5.49,
+            "max_drawdown_pct": -7.73,
+            "sharpe": 0.41,
+            "sortino": 0.53,
+            "profit_factor": 1.56,
+            "trades": 31,
+            "win_rate_pct": 19.35,
+            "exposure_pct": 31.87,
+            "total_fees_usd": 487.62
+          },
+          "buy_and_hold_pct": 39.61,
+          "beats_ma_portfolio": true,
+          "symbols_beating_ma": 4,
+          "per_symbol": {
+            "AAPL": {
+              "candidate": {
+                "total_return_pct": 3.22,
+                "max_drawdown_pct": -8.03,
+                "sharpe": 0.26,
+                "sortino": 0.25,
+                "profit_factor": 1.33,
+                "trades": 8,
+                "win_rate_pct": 50.0,
+                "exposure_pct": 36.23,
+                "total_fees_usd": 659.34
+              },
+              "ma_lab": {
+                "total_return_pct": -8.84,
+                "max_drawdown_pct": -12.41,
+                "sharpe": -0.83,
+                "sortino": -0.55,
+                "profit_factor": 0.0,
+                "trades": 6,
+                "win_rate_pct": 0.0,
+                "exposure_pct": 19.84,
+                "total_fees_usd": 452.66
+              },
+              "buy_and_hold_pct": 6.52,
+              "beats_ma": true
+            },
+            "MSFT": {
+              "candidate": {
+                "total_return_pct": 10.18,
+                "max_drawdown_pct": -7.95,
+                "sharpe": 0.59,
+                "sortino": 0.7,
+                "profit_factor": 2.46,
+                "trades": 9,
+                "win_rate_pct": 44.44,
+                "exposure_pct": 47.54,
+                "total_fees_usd": 719.39
+              },
+              "ma_lab": {
+                "total_return_pct": -3.44,
+                "max_drawdown_pct": -11.34,
+                "sharpe": -0.27,
+                "sortino": -0.21,
+                "profit_factor": 0.66,
+                "trades": 6,
+                "win_rate_pct": 16.67,
+                "exposure_pct": 28.03,
+                "total_fees_usd": 452.76
+              },
+              "buy_and_hold_pct": 17.54,
+              "beats_ma": true
+            },
+            "NVDA": {
+              "candidate": {
+                "total_return_pct": 58.89,
+                "max_drawdown_pct": -12.71,
+                "sharpe": 1.22,
+                "sortino": 1.73,
+                "profit_factor": 5.24,
+                "trades": 8,
+                "win_rate_pct": 50.0,
+                "exposure_pct": 47.38,
+                "total_fees_usd": 755.21
+              },
+              "ma_lab": {
+                "total_return_pct": 34.24,
+                "max_drawdown_pct": -10.73,
+                "sharpe": 0.87,
+                "sortino": 1.1,
+                "profit_factor": 4.53,
+                "trades": 5,
+                "win_rate_pct": 20.0,
+                "exposure_pct": 34.43,
+                "total_fees_usd": 453.3
+              },
+              "buy_and_hold_pct": 164.85,
+              "beats_ma": true
+            },
+            "AMZN": {
+              "candidate": {
+                "total_return_pct": 11.21,
+                "max_drawdown_pct": -8.53,
+                "sharpe": 0.55,
+                "sortino": 0.58,
+                "profit_factor": 2.05,
+                "trades": 9,
+                "win_rate_pct": 44.44,
+                "exposure_pct": 38.85,
+                "total_fees_usd": 781.86
+              },
+              "ma_lab": {
+                "total_return_pct": 11.18,
+                "max_drawdown_pct": -8.15,
+                "sharpe": 0.54,
+                "sortino": 0.56,
+                "profit_factor": 2.71,
+                "trades": 5,
+                "win_rate_pct": 40.0,
+                "exposure_pct": 43.11,
+                "total_fees_usd": 403.21
+              },
+              "buy_and_hold_pct": -2.25,
+              "beats_ma": true
+            },
+            "GOOGL": {
+              "candidate": {
+                "total_return_pct": -14.82,
+                "max_drawdown_pct": -18.27,
+                "sharpe": -0.74,
+                "sortino": -0.64,
+                "profit_factor": 0.4,
+                "trades": 14,
+                "win_rate_pct": 21.43,
+                "exposure_pct": 37.7,
+                "total_fees_usd": 996.72
+              },
+              "ma_lab": {
+                "total_return_pct": -5.69,
+                "max_drawdown_pct": -11.58,
+                "sharpe": -0.27,
+                "sortino": -0.23,
+                "profit_factor": 0.6,
+                "trades": 9,
+                "win_rate_pct": 22.22,
+                "exposure_pct": 33.93,
+                "total_fees_usd": 676.16
+              },
+              "buy_and_hold_pct": 11.4,
+              "beats_ma": false
+            }
+          }
+        },
+        "H2": {
+          "portfolio_candidate": {
+            "total_return_pct": 4.71,
+            "max_drawdown_pct": -6.51,
+            "sharpe": 0.39,
+            "sortino": 0.48,
+            "profit_factor": 1.25,
+            "trades": 58,
+            "win_rate_pct": 43.1,
+            "exposure_pct": 45.83,
+            "total_fees_usd": 978.83
+          },
+          "portfolio_ma_lab": {
+            "total_return_pct": 11.25,
+            "max_drawdown_pct": -6.65,
+            "sharpe": 0.81,
+            "sortino": 1.0,
+            "profit_factor": 2.18,
+            "trades": 39,
+            "win_rate_pct": 38.46,
+            "exposure_pct": 45.49,
+            "total_fees_usd": 675.84
+          },
+          "buy_and_hold_pct": 68.08,
+          "beats_ma_portfolio": false,
+          "symbols_beating_ma": 1,
+          "per_symbol": {
+            "AAPL": {
+              "candidate": {
+                "total_return_pct": 15.17,
+                "max_drawdown_pct": -7.59,
+                "sharpe": 0.83,
+                "sortino": 0.89,
+                "profit_factor": 2.95,
+                "trades": 11,
+                "win_rate_pct": 63.64,
+                "exposure_pct": 52.87,
+                "total_fees_usd": 983.6
+              },
+              "ma_lab": {
+                "total_return_pct": 16.45,
+                "max_drawdown_pct": -10.34,
+                "sharpe": 0.78,
+                "sortino": 0.88,
+                "profit_factor": 2.47,
+                "trades": 10,
+                "win_rate_pct": 40.0,
+                "exposure_pct": 59.53,
+                "total_fees_usd": 875.96
+              },
+              "buy_and_hold_pct": 111.58,
+              "beats_ma": false
+            },
+            "MSFT": {
+              "candidate": {
+                "total_return_pct": 3.93,
+                "max_drawdown_pct": -10.37,
+                "sharpe": 0.24,
+                "sortino": 0.26,
+                "profit_factor": 1.26,
+                "trades": 11,
+                "win_rate_pct": 27.27,
+                "exposure_pct": 43.72,
+                "total_fees_usd": 891.83
+              },
+              "ma_lab": {
+                "total_return_pct": -4.17,
+                "max_drawdown_pct": -11.03,
+                "sharpe": -0.25,
+                "sortino": -0.23,
+                "profit_factor": 0.63,
+                "trades": 7,
+                "win_rate_pct": 28.57,
+                "exposure_pct": 41.4,
+                "total_fees_usd": 535.23
+              },
+              "buy_and_hold_pct": 28.31,
+              "beats_ma": true
+            },
+            "NVDA": {
+              "candidate": {
+                "total_return_pct": 0.73,
+                "max_drawdown_pct": -17.55,
+                "sharpe": 0.08,
+                "sortino": 0.08,
+                "profit_factor": 1.02,
+                "trades": 14,
+                "win_rate_pct": 28.57,
+                "exposure_pct": 42.95,
+                "total_fees_usd": 1208.77
+              },
+              "ma_lab": {
+                "total_return_pct": 15.13,
+                "max_drawdown_pct": -15.81,
+                "sharpe": 0.49,
+                "sortino": 0.47,
+                "profit_factor": 2.73,
+                "trades": 9,
+                "win_rate_pct": 44.44,
+                "exposure_pct": 44.96,
+                "total_fees_usd": 817.57
+              },
+              "buy_and_hold_pct": 87.65,
+              "beats_ma": false
+            },
+            "AMZN": {
+              "candidate": {
+                "total_return_pct": -9.89,
+                "max_drawdown_pct": -17.76,
+                "sharpe": -0.43,
+                "sortino": -0.41,
+                "profit_factor": 0.51,
+                "trades": 13,
+                "win_rate_pct": 46.15,
+                "exposure_pct": 42.64,
+                "total_fees_usd": 1028.42
+              },
+              "ma_lab": {
+                "total_return_pct": -8.46,
+                "max_drawdown_pct": -10.96,
+                "sharpe": -0.53,
+                "sortino": -0.42,
+                "profit_factor": 0.32,
+                "trades": 8,
+                "win_rate_pct": 25.0,
+                "exposure_pct": 29.46,
+                "total_fees_usd": 612.65
+              },
+              "buy_and_hold_pct": 40.94,
+              "beats_ma": false
+            },
+            "GOOGL": {
+              "candidate": {
+                "total_return_pct": 13.6,
+                "max_drawdown_pct": -8.08,
+                "sharpe": 0.63,
+                "sortino": 0.73,
+                "profit_factor": 1.92,
+                "trades": 9,
+                "win_rate_pct": 55.56,
+                "exposure_pct": 46.98,
+                "total_fees_usd": 781.54
+              },
+              "ma_lab": {
+                "total_return_pct": 37.29,
+                "max_drawdown_pct": -8.46,
+                "sharpe": 1.3,
+                "sortino": 1.62,
+                "profit_factor": 10.8,
+                "trades": 5,
+                "win_rate_pct": 60.0,
+                "exposure_pct": 52.09,
+                "total_fees_usd": 537.81
+              },
+              "buy_and_hold_pct": 71.92,
+              "beats_ma": false
+            }
+          }
+        }
+      },
+      "beats_ma_both_halves": false
+    },
+    "SUPERTREND": {
+      "candidate": "SUPERTREND",
+      "halves": {
+        "H1": {
+          "portfolio_candidate": {
+            "total_return_pct": 16.73,
+            "max_drawdown_pct": -8.75,
+            "sharpe": 0.79,
+            "sortino": 1.15,
+            "profit_factor": 2.04,
+            "trades": 45,
+            "win_rate_pct": 40.0,
+            "exposure_pct": 52.03,
+            "total_fees_usd": 735.19
+          },
+          "portfolio_ma_lab": {
+            "total_return_pct": 5.49,
+            "max_drawdown_pct": -7.73,
+            "sharpe": 0.41,
+            "sortino": 0.53,
+            "profit_factor": 1.56,
+            "trades": 31,
+            "win_rate_pct": 19.35,
+            "exposure_pct": 31.87,
+            "total_fees_usd": 487.62
+          },
+          "buy_and_hold_pct": 39.61,
+          "beats_ma_portfolio": true,
+          "symbols_beating_ma": 3,
+          "per_symbol": {
+            "AAPL": {
+              "candidate": {
+                "total_return_pct": 2.24,
+                "max_drawdown_pct": -7.98,
+                "sharpe": 0.17,
+                "sortino": 0.18,
+                "profit_factor": 1.16,
+                "trades": 9,
+                "win_rate_pct": 33.33,
+                "exposure_pct": 44.43,
+                "total_fees_usd": 728.25
+              },
+              "ma_lab": {
+                "total_return_pct": -8.84,
+                "max_drawdown_pct": -12.41,
+                "sharpe": -0.83,
+                "sortino": -0.55,
+                "profit_factor": 0.0,
+                "trades": 6,
+                "win_rate_pct": 0.0,
+                "exposure_pct": 19.84,
+                "total_fees_usd": 452.66
+              },
+              "buy_and_hold_pct": 6.52,
+              "beats_ma": true
+            },
+            "MSFT": {
+              "candidate": {
+                "total_return_pct": 5.15,
+                "max_drawdown_pct": -10.3,
+                "sharpe": 0.29,
+                "sortino": 0.34,
+                "profit_factor": 1.47,
+                "trades": 8,
+                "win_rate_pct": 37.5,
+                "exposure_pct": 55.08,
+                "total_fees_usd": 617.38
+              },
+              "ma_lab": {
+                "total_return_pct": -3.44,
+                "max_drawdown_pct": -11.34,
+                "sharpe": -0.27,
+                "sortino": -0.21,
+                "profit_factor": 0.66,
+                "trades": 6,
+                "win_rate_pct": 16.67,
+                "exposure_pct": 28.03,
+                "total_fees_usd": 452.76
+              },
+              "buy_and_hold_pct": 17.54,
+              "beats_ma": true
+            },
+            "NVDA": {
+              "candidate": {
+                "total_return_pct": 75.07,
+                "max_drawdown_pct": -17.16,
+                "sharpe": 1.26,
+                "sortino": 1.92,
+                "profit_factor": 4.38,
+                "trades": 8,
+                "win_rate_pct": 37.5,
+                "exposure_pct": 57.54,
+                "total_fees_usd": 854.01
+              },
+              "ma_lab": {
+                "total_return_pct": 34.24,
+                "max_drawdown_pct": -10.73,
+                "sharpe": 0.87,
+                "sortino": 1.1,
+                "profit_factor": 4.53,
+                "trades": 5,
+                "win_rate_pct": 20.0,
+                "exposure_pct": 34.43,
+                "total_fees_usd": 453.3
+              },
+              "buy_and_hold_pct": 164.85,
+              "beats_ma": true
+            },
+            "AMZN": {
+              "candidate": {
+                "total_return_pct": 9.71,
+                "max_drawdown_pct": -15.73,
+                "sharpe": 0.42,
+                "sortino": 0.51,
+                "profit_factor": 1.76,
+                "trades": 8,
+                "win_rate_pct": 62.5,
+                "exposure_pct": 54.26,
+                "total_fees_usd": 617.28
+              },
+              "ma_lab": {
+                "total_return_pct": 11.18,
+                "max_drawdown_pct": -8.15,
+                "sharpe": 0.54,
+                "sortino": 0.56,
+                "profit_factor": 2.71,
+                "trades": 5,
+                "win_rate_pct": 40.0,
+                "exposure_pct": 43.11,
+                "total_fees_usd": 403.21
+              },
+              "buy_and_hold_pct": -2.25,
+              "beats_ma": false
+            },
+            "GOOGL": {
+              "candidate": {
+                "total_return_pct": -8.5,
+                "max_drawdown_pct": -15.06,
+                "sharpe": -0.34,
+                "sortino": -0.34,
+                "profit_factor": 0.58,
+                "trades": 12,
+                "win_rate_pct": 33.33,
+                "exposure_pct": 48.85,
+                "total_fees_usd": 859.07
+              },
+              "ma_lab": {
+                "total_return_pct": -5.69,
+                "max_drawdown_pct": -11.58,
+                "sharpe": -0.27,
+                "sortino": -0.23,
+                "profit_factor": 0.6,
+                "trades": 9,
+                "win_rate_pct": 22.22,
+                "exposure_pct": 33.93,
+                "total_fees_usd": 676.16
+              },
+              "buy_and_hold_pct": 11.4,
+              "beats_ma": false
+            }
+          }
+        },
+        "H2": {
+          "portfolio_candidate": {
+            "total_return_pct": 15.23,
+            "max_drawdown_pct": -5.56,
+            "sharpe": 1.05,
+            "sortino": 1.5,
+            "profit_factor": 2.03,
+            "trades": 49,
+            "win_rate_pct": 51.02,
+            "exposure_pct": 55.13,
+            "total_fees_usd": 868.19
+          },
+          "portfolio_ma_lab": {
+            "total_return_pct": 11.25,
+            "max_drawdown_pct": -6.65,
+            "sharpe": 0.81,
+            "sortino": 1.0,
+            "profit_factor": 2.18,
+            "trades": 39,
+            "win_rate_pct": 38.46,
+            "exposure_pct": 45.49,
+            "total_fees_usd": 675.84
+          },
+          "buy_and_hold_pct": 68.08,
+          "beats_ma_portfolio": true,
+          "symbols_beating_ma": 3,
+          "per_symbol": {
+            "AAPL": {
+              "candidate": {
+                "total_return_pct": 16.3,
+                "max_drawdown_pct": -10.1,
+                "sharpe": 0.77,
+                "sortino": 0.92,
+                "profit_factor": 2.75,
+                "trades": 11,
+                "win_rate_pct": 54.55,
+                "exposure_pct": 67.44,
+                "total_fees_usd": 956.0
+              },
+              "ma_lab": {
+                "total_return_pct": 16.45,
+                "max_drawdown_pct": -10.34,
+                "sharpe": 0.78,
+                "sortino": 0.88,
+                "profit_factor": 2.47,
+                "trades": 10,
+                "win_rate_pct": 40.0,
+                "exposure_pct": 59.53,
+                "total_fees_usd": 875.96
+              },
+              "buy_and_hold_pct": 111.58,
+              "beats_ma": false
+            },
+            "MSFT": {
+              "candidate": {
+                "total_return_pct": 12.12,
+                "max_drawdown_pct": -7.49,
+                "sharpe": 0.58,
+                "sortino": 0.58,
+                "profit_factor": 1.8,
+                "trades": 10,
+                "win_rate_pct": 40.0,
+                "exposure_pct": 46.98,
+                "total_fees_usd": 845.95
+              },
+              "ma_lab": {
+                "total_return_pct": -4.17,
+                "max_drawdown_pct": -11.03,
+                "sharpe": -0.25,
+                "sortino": -0.23,
+                "profit_factor": 0.63,
+                "trades": 7,
+                "win_rate_pct": 28.57,
+                "exposure_pct": 41.4,
+                "total_fees_usd": 535.23
+              },
+              "buy_and_hold_pct": 28.31,
+              "beats_ma": true
+            },
+            "NVDA": {
+              "candidate": {
+                "total_return_pct": 24.12,
+                "max_drawdown_pct": -15.82,
+                "sharpe": 0.74,
+                "sortino": 0.83,
+                "profit_factor": 2.11,
+                "trades": 10,
+                "win_rate_pct": 50.0,
+                "exposure_pct": 51.16,
+                "total_fees_usd": 952.06
+              },
+              "ma_lab": {
+                "total_return_pct": 15.13,
+                "max_drawdown_pct": -15.81,
+                "sharpe": 0.49,
+                "sortino": 0.47,
+                "profit_factor": 2.73,
+                "trades": 9,
+                "win_rate_pct": 44.44,
+                "exposure_pct": 44.96,
+                "total_fees_usd": 817.57
+              },
+              "buy_and_hold_pct": 87.65,
+              "beats_ma": true
+            },
+            "AMZN": {
+              "candidate": {
+                "total_return_pct": -5.59,
+                "max_drawdown_pct": -14.9,
+                "sharpe": -0.22,
+                "sortino": -0.25,
+                "profit_factor": 0.65,
+                "trades": 11,
+                "win_rate_pct": 45.45,
+                "exposure_pct": 54.26,
+                "total_fees_usd": 896.57
+              },
+              "ma_lab": {
+                "total_return_pct": -8.46,
+                "max_drawdown_pct": -10.96,
+                "sharpe": -0.53,
+                "sortino": -0.42,
+                "profit_factor": 0.32,
+                "trades": 8,
+                "win_rate_pct": 25.0,
+                "exposure_pct": 29.46,
+                "total_fees_usd": 612.65
+              },
+              "buy_and_hold_pct": 40.94,
+              "beats_ma": true
+            },
+            "GOOGL": {
+              "candidate": {
+                "total_return_pct": 29.18,
+                "max_drawdown_pct": -12.85,
+                "sharpe": 1.1,
+                "sortino": 1.33,
+                "profit_factor": 3.47,
+                "trades": 7,
+                "win_rate_pct": 71.43,
+                "exposure_pct": 55.81,
+                "total_fees_usd": 690.36
+              },
+              "ma_lab": {
+                "total_return_pct": 37.29,
+                "max_drawdown_pct": -8.46,
+                "sharpe": 1.3,
+                "sortino": 1.62,
+                "profit_factor": 10.8,
+                "trades": 5,
+                "win_rate_pct": 60.0,
+                "exposure_pct": 52.09,
+                "total_fees_usd": 537.81
+              },
+              "buy_and_hold_pct": 71.92,
+              "beats_ma": false
+            }
+          }
+        }
+      },
+      "beats_ma_both_halves": true
+    },
+    "TSMOM": {
+      "candidate": "TSMOM",
+      "halves": {
+        "H1": {
+          "portfolio_candidate": {
+            "total_return_pct": 9.6,
+            "max_drawdown_pct": -8.5,
+            "sharpe": 0.65,
+            "sortino": 0.84,
+            "profit_factor": 1.82,
+            "trades": 71,
+            "win_rate_pct": 30.99,
+            "exposure_pct": 41.93,
+            "total_fees_usd": 1106.28
+          },
+          "portfolio_ma_lab": {
+            "total_return_pct": 5.49,
+            "max_drawdown_pct": -7.73,
+            "sharpe": 0.41,
+            "sortino": 0.53,
+            "profit_factor": 1.56,
+            "trades": 31,
+            "win_rate_pct": 19.35,
+            "exposure_pct": 31.87,
+            "total_fees_usd": 487.62
+          },
+          "buy_and_hold_pct": 39.61,
+          "beats_ma_portfolio": true,
+          "symbols_beating_ma": 3,
+          "per_symbol": {
+            "AAPL": {
+              "candidate": {
+                "total_return_pct": -4.79,
+                "max_drawdown_pct": -11.39,
+                "sharpe": -0.33,
+                "sortino": -0.28,
+                "profit_factor": 0.62,
+                "trades": 15,
+                "win_rate_pct": 13.33,
+                "exposure_pct": 37.54,
+                "total_fees_usd": 1135.29
+              },
+              "ma_lab": {
+                "total_return_pct": -8.84,
+                "max_drawdown_pct": -12.41,
+                "sharpe": -0.83,
+                "sortino": -0.55,
+                "profit_factor": 0.0,
+                "trades": 6,
+                "win_rate_pct": 0.0,
+                "exposure_pct": 19.84,
+                "total_fees_usd": 452.66
+              },
+              "buy_and_hold_pct": 6.52,
+              "beats_ma": true
+            },
+            "MSFT": {
+              "candidate": {
+                "total_return_pct": 4.28,
+                "max_drawdown_pct": -9.11,
+                "sharpe": 0.27,
+                "sortino": 0.3,
+                "profit_factor": 1.29,
+                "trades": 18,
+                "win_rate_pct": 33.33,
+                "exposure_pct": 50.66,
+                "total_fees_usd": 1411.43
+              },
+              "ma_lab": {
+                "total_return_pct": -3.44,
+                "max_drawdown_pct": -11.34,
+                "sharpe": -0.27,
+                "sortino": -0.21,
+                "profit_factor": 0.66,
+                "trades": 6,
+                "win_rate_pct": 16.67,
+                "exposure_pct": 28.03,
+                "total_fees_usd": 452.76
+              },
+              "buy_and_hold_pct": 17.54,
+              "beats_ma": true
+            },
+            "NVDA": {
+              "candidate": {
+                "total_return_pct": 32.55,
+                "max_drawdown_pct": -11.34,
+                "sharpe": 1.06,
+                "sortino": 0.84,
+                "profit_factor": 5.72,
+                "trades": 8,
+                "win_rate_pct": 50.0,
+                "exposure_pct": 23.93,
+                "total_fees_usd": 658.53
+              },
+              "ma_lab": {
+                "total_return_pct": 34.24,
+                "max_drawdown_pct": -10.73,
+                "sharpe": 0.87,
+                "sortino": 1.1,
+                "profit_factor": 4.53,
+                "trades": 5,
+                "win_rate_pct": 20.0,
+                "exposure_pct": 34.43,
+                "total_fees_usd": 453.3
+              },
+              "buy_and_hold_pct": 164.85,
+              "beats_ma": false
+            },
+            "AMZN": {
+              "candidate": {
+                "total_return_pct": 4.15,
+                "max_drawdown_pct": -13.61,
+                "sharpe": 0.22,
+                "sortino": 0.26,
+                "profit_factor": 1.27,
+                "trades": 16,
+                "win_rate_pct": 31.25,
+                "exposure_pct": 50.49,
+                "total_fees_usd": 1189.95
+              },
+              "ma_lab": {
+                "total_return_pct": 11.18,
+                "max_drawdown_pct": -8.15,
+                "sharpe": 0.54,
+                "sortino": 0.56,
+                "profit_factor": 2.71,
+                "trades": 5,
+                "win_rate_pct": 40.0,
+                "exposure_pct": 43.11,
+                "total_fees_usd": 403.21
+              },
+              "buy_and_hold_pct": -2.25,
+              "beats_ma": false
+            },
+            "GOOGL": {
+              "candidate": {
+                "total_return_pct": 11.79,
+                "max_drawdown_pct": -6.65,
+                "sharpe": 0.54,
+                "sortino": 0.5,
+                "profit_factor": 2.28,
+                "trades": 14,
+                "win_rate_pct": 35.71,
+                "exposure_pct": 47.05,
+                "total_fees_usd": 1136.17
+              },
+              "ma_lab": {
+                "total_return_pct": -5.69,
+                "max_drawdown_pct": -11.58,
+                "sharpe": -0.27,
+                "sortino": -0.23,
+                "profit_factor": 0.6,
+                "trades": 9,
+                "win_rate_pct": 22.22,
+                "exposure_pct": 33.93,
+                "total_fees_usd": 676.16
+              },
+              "buy_and_hold_pct": 11.4,
+              "beats_ma": true
+            }
+          }
+        },
+        "H2": {
+          "portfolio_candidate": {
+            "total_return_pct": 8.0,
+            "max_drawdown_pct": -6.32,
+            "sharpe": 0.55,
+            "sortino": 0.7,
+            "profit_factor": 1.5,
+            "trades": 90,
+            "win_rate_pct": 41.11,
+            "exposure_pct": 55.91,
+            "total_fees_usd": 1474.93
+          },
+          "portfolio_ma_lab": {
+            "total_return_pct": 11.25,
+            "max_drawdown_pct": -6.65,
+            "sharpe": 0.81,
+            "sortino": 1.0,
+            "profit_factor": 2.18,
+            "trades": 39,
+            "win_rate_pct": 38.46,
+            "exposure_pct": 45.49,
+            "total_fees_usd": 675.84
+          },
+          "buy_and_hold_pct": 68.08,
+          "beats_ma_portfolio": false,
+          "symbols_beating_ma": 2,
+          "per_symbol": {
+            "AAPL": {
+              "candidate": {
+                "total_return_pct": 33.0,
+                "max_drawdown_pct": -6.99,
+                "sharpe": 1.3,
+                "sortino": 1.57,
+                "profit_factor": 8.91,
+                "trades": 13,
+                "win_rate_pct": 69.23,
+                "exposure_pct": 73.8,
+                "total_fees_usd": 1225.98
+              },
+              "ma_lab": {
+                "total_return_pct": 16.45,
+                "max_drawdown_pct": -10.34,
+                "sharpe": 0.78,
+                "sortino": 0.88,
+                "profit_factor": 2.47,
+                "trades": 10,
+                "win_rate_pct": 40.0,
+                "exposure_pct": 59.53,
+                "total_fees_usd": 875.96
+              },
+              "buy_and_hold_pct": 111.58,
+              "beats_ma": true
+            },
+            "MSFT": {
+              "candidate": {
+                "total_return_pct": -3.89,
+                "max_drawdown_pct": -13.3,
+                "sharpe": -0.16,
+                "sortino": -0.18,
+                "profit_factor": 0.79,
+                "trades": 20,
+                "win_rate_pct": 30.0,
+                "exposure_pct": 56.9,
+                "total_fees_usd": 1530.79
+              },
+              "ma_lab": {
+                "total_return_pct": -4.17,
+                "max_drawdown_pct": -11.03,
+                "sharpe": -0.25,
+                "sortino": -0.23,
+                "profit_factor": 0.63,
+                "trades": 7,
+                "win_rate_pct": 28.57,
+                "exposure_pct": 41.4,
+                "total_fees_usd": 535.23
+              },
+              "buy_and_hold_pct": 28.31,
+              "beats_ma": true
+            },
+            "NVDA": {
+              "candidate": {
+                "total_return_pct": 1.57,
+                "max_drawdown_pct": -13.0,
+                "sharpe": 0.11,
+                "sortino": 0.12,
+                "profit_factor": 1.07,
+                "trades": 24,
+                "win_rate_pct": 45.83,
+                "exposure_pct": 47.6,
+                "total_fees_usd": 1935.33
+              },
+              "ma_lab": {
+                "total_return_pct": 15.13,
+                "max_drawdown_pct": -15.81,
+                "sharpe": 0.49,
+                "sortino": 0.47,
+                "profit_factor": 2.73,
+                "trades": 9,
+                "win_rate_pct": 44.44,
+                "exposure_pct": 44.96,
+                "total_fees_usd": 817.57
+              },
+              "buy_and_hold_pct": 87.65,
+              "beats_ma": false
+            },
+            "AMZN": {
+              "candidate": {
+                "total_return_pct": -12.88,
+                "max_drawdown_pct": -17.91,
+                "sharpe": -0.56,
+                "sortino": -0.55,
+                "profit_factor": 0.41,
+                "trades": 24,
+                "win_rate_pct": 37.5,
+                "exposure_pct": 47.75,
+                "total_fees_usd": 1854.28
+              },
+              "ma_lab": {
+                "total_return_pct": -8.46,
+                "max_drawdown_pct": -10.96,
+                "sharpe": -0.53,
+                "sortino": -0.42,
+                "profit_factor": 0.32,
+                "trades": 8,
+                "win_rate_pct": 25.0,
+                "exposure_pct": 29.46,
+                "total_fees_usd": 612.65
+              },
+              "buy_and_hold_pct": 40.94,
+              "beats_ma": false
+            },
+            "GOOGL": {
+              "candidate": {
+                "total_return_pct": 22.2,
+                "max_drawdown_pct": -12.79,
+                "sharpe": 0.81,
+                "sortino": 1.02,
+                "profit_factor": 2.94,
+                "trades": 9,
+                "win_rate_pct": 22.22,
+                "exposure_pct": 53.49,
+                "total_fees_usd": 828.27
+              },
+              "ma_lab": {
+                "total_return_pct": 37.29,
+                "max_drawdown_pct": -8.46,
+                "sharpe": 1.3,
+                "sortino": 1.62,
+                "profit_factor": 10.8,
+                "trades": 5,
+                "win_rate_pct": 60.0,
+                "exposure_pct": 52.09,
+                "total_fees_usd": 537.81
+              },
+              "buy_and_hold_pct": 71.92,
+              "beats_ma": false
+            }
+          }
+        }
+      },
+      "beats_ma_both_halves": false
+    },
+    "KELTNER": {
+      "candidate": "KELTNER",
+      "halves": {
+        "H1": {
+          "portfolio_candidate": {
+            "total_return_pct": 10.46,
+            "max_drawdown_pct": -4.29,
+            "sharpe": 0.82,
+            "sortino": 1.08,
+            "profit_factor": 2.24,
+            "trades": 44,
+            "win_rate_pct": 43.18,
+            "exposure_pct": 27.9,
+            "total_fees_usd": 706.97
+          },
+          "portfolio_ma_lab": {
+            "total_return_pct": 5.49,
+            "max_drawdown_pct": -7.73,
+            "sharpe": 0.41,
+            "sortino": 0.53,
+            "profit_factor": 1.56,
+            "trades": 31,
+            "win_rate_pct": 19.35,
+            "exposure_pct": 31.87,
+            "total_fees_usd": 487.62
+          },
+          "buy_and_hold_pct": 39.61,
+          "beats_ma_portfolio": true,
+          "symbols_beating_ma": 4,
+          "per_symbol": {
+            "AAPL": {
+              "candidate": {
+                "total_return_pct": 6.07,
+                "max_drawdown_pct": -5.45,
+                "sharpe": 0.54,
+                "sortino": 0.48,
+                "profit_factor": 2.4,
+                "trades": 6,
+                "win_rate_pct": 66.67,
+                "exposure_pct": 28.36,
+                "total_fees_usd": 495.83
+              },
+              "ma_lab": {
+                "total_return_pct": -8.84,
+                "max_drawdown_pct": -12.41,
+                "sharpe": -0.83,
+                "sortino": -0.55,
+                "profit_factor": 0.0,
+                "trades": 6,
+                "win_rate_pct": 0.0,
+                "exposure_pct": 19.84,
+                "total_fees_usd": 452.66
+              },
+              "buy_and_hold_pct": 6.52,
+              "beats_ma": true
+            },
+            "MSFT": {
+              "candidate": {
+                "total_return_pct": -0.39,
+                "max_drawdown_pct": -5.5,
+                "sharpe": -0.01,
+                "sortino": -0.01,
+                "profit_factor": 0.94,
+                "trades": 9,
+                "win_rate_pct": 44.44,
+                "exposure_pct": 26.07,
+                "total_fees_usd": 702.5
+              },
+              "ma_lab": {
+                "total_return_pct": -3.44,
+                "max_drawdown_pct": -11.34,
+                "sharpe": -0.27,
+                "sortino": -0.21,
+                "profit_factor": 0.66,
+                "trades": 6,
+                "win_rate_pct": 16.67,
+                "exposure_pct": 28.03,
+                "total_fees_usd": 452.76
+              },
+              "buy_and_hold_pct": 17.54,
+              "beats_ma": true
+            },
+            "NVDA": {
+              "candidate": {
+                "total_return_pct": 47.63,
+                "max_drawdown_pct": -9.23,
+                "sharpe": 1.23,
+                "sortino": 1.63,
+                "profit_factor": 4.72,
+                "trades": 11,
+                "win_rate_pct": 45.45,
+                "exposure_pct": 36.72,
+                "total_fees_usd": 936.26
+              },
+              "ma_lab": {
+                "total_return_pct": 34.24,
+                "max_drawdown_pct": -10.73,
+                "sharpe": 0.87,
+                "sortino": 1.1,
+                "profit_factor": 4.53,
+                "trades": 5,
+                "win_rate_pct": 20.0,
+                "exposure_pct": 34.43,
+                "total_fees_usd": 453.3
+              },
+              "buy_and_hold_pct": 164.85,
+              "beats_ma": true
+            },
+            "AMZN": {
+              "candidate": {
+                "total_return_pct": -0.76,
+                "max_drawdown_pct": -10.08,
+                "sharpe": -0.01,
+                "sortino": -0.01,
+                "profit_factor": 0.94,
+                "trades": 11,
+                "win_rate_pct": 27.27,
+                "exposure_pct": 29.02,
+                "total_fees_usd": 849.99
+              },
+              "ma_lab": {
+                "total_return_pct": 11.18,
+                "max_drawdown_pct": -8.15,
+                "sharpe": 0.54,
+                "sortino": 0.56,
+                "profit_factor": 2.71,
+                "trades": 5,
+                "win_rate_pct": 40.0,
+                "exposure_pct": 43.11,
+                "total_fees_usd": 403.21
+              },
+              "buy_and_hold_pct": -2.25,
+              "beats_ma": false
+            },
+            "GOOGL": {
+              "candidate": {
+                "total_return_pct": -0.26,
+                "max_drawdown_pct": -6.03,
+                "sharpe": 0.02,
+                "sortino": 0.01,
+                "profit_factor": 0.96,
+                "trades": 7,
+                "win_rate_pct": 42.86,
+                "exposure_pct": 19.34,
+                "total_fees_usd": 550.29
+              },
+              "ma_lab": {
+                "total_return_pct": -5.69,
+                "max_drawdown_pct": -11.58,
+                "sharpe": -0.27,
+                "sortino": -0.23,
+                "profit_factor": 0.6,
+                "trades": 9,
+                "win_rate_pct": 22.22,
+                "exposure_pct": 33.93,
+                "total_fees_usd": 676.16
+              },
+              "buy_and_hold_pct": 11.4,
+              "beats_ma": true
+            }
+          }
+        },
+        "H2": {
+          "portfolio_candidate": {
+            "total_return_pct": 6.0,
+            "max_drawdown_pct": -3.97,
+            "sharpe": 0.69,
+            "sortino": 0.79,
+            "profit_factor": 1.57,
+            "trades": 50,
+            "win_rate_pct": 40.0,
+            "exposure_pct": 27.94,
+            "total_fees_usd": 839.18
+          },
+          "portfolio_ma_lab": {
+            "total_return_pct": 11.25,
+            "max_drawdown_pct": -6.65,
+            "sharpe": 0.81,
+            "sortino": 1.0,
+            "profit_factor": 2.18,
+            "trades": 39,
+            "win_rate_pct": 38.46,
+            "exposure_pct": 45.49,
+            "total_fees_usd": 675.84
+          },
+          "buy_and_hold_pct": 68.08,
+          "beats_ma_portfolio": false,
+          "symbols_beating_ma": 1,
+          "per_symbol": {
+            "AAPL": {
+              "candidate": {
+                "total_return_pct": 5.52,
+                "max_drawdown_pct": -7.58,
+                "sharpe": 0.4,
+                "sortino": 0.3,
+                "profit_factor": 1.64,
+                "trades": 10,
+                "win_rate_pct": 50.0,
+                "exposure_pct": 33.33,
+                "total_fees_usd": 861.76
+              },
+              "ma_lab": {
+                "total_return_pct": 16.45,
+                "max_drawdown_pct": -10.34,
+                "sharpe": 0.78,
+                "sortino": 0.88,
+                "profit_factor": 2.47,
+                "trades": 10,
+                "win_rate_pct": 40.0,
+                "exposure_pct": 59.53,
+                "total_fees_usd": 875.96
+              },
+              "buy_and_hold_pct": 111.58,
+              "beats_ma": false
+            },
+            "MSFT": {
+              "candidate": {
+                "total_return_pct": 1.58,
+                "max_drawdown_pct": -7.79,
+                "sharpe": 0.15,
+                "sortino": 0.1,
+                "profit_factor": 1.15,
+                "trades": 9,
+                "win_rate_pct": 33.33,
+                "exposure_pct": 25.43,
+                "total_fees_usd": 730.11
+              },
+              "ma_lab": {
+                "total_return_pct": -4.17,
+                "max_drawdown_pct": -11.03,
+                "sharpe": -0.25,
+                "sortino": -0.23,
+                "profit_factor": 0.63,
+                "trades": 7,
+                "win_rate_pct": 28.57,
+                "exposure_pct": 41.4,
+                "total_fees_usd": 535.23
+              },
+              "buy_and_hold_pct": 28.31,
+              "beats_ma": true
+            },
+            "NVDA": {
+              "candidate": {
+                "total_return_pct": 10.67,
+                "max_drawdown_pct": -8.96,
+                "sharpe": 0.55,
+                "sortino": 0.46,
+                "profit_factor": 1.84,
+                "trades": 10,
+                "win_rate_pct": 40.0,
+                "exposure_pct": 24.81,
+                "total_fees_usd": 886.77
+              },
+              "ma_lab": {
+                "total_return_pct": 15.13,
+                "max_drawdown_pct": -15.81,
+                "sharpe": 0.49,
+                "sortino": 0.47,
+                "profit_factor": 2.73,
+                "trades": 9,
+                "win_rate_pct": 44.44,
+                "exposure_pct": 44.96,
+                "total_fees_usd": 817.57
+              },
+              "buy_and_hold_pct": 87.65,
+              "beats_ma": false
+            },
+            "AMZN": {
+              "candidate": {
+                "total_return_pct": -9.52,
+                "max_drawdown_pct": -12.12,
+                "sharpe": -0.75,
+                "sortino": -0.47,
+                "profit_factor": 0.32,
+                "trades": 12,
+                "win_rate_pct": 25.0,
+                "exposure_pct": 22.17,
+                "total_fees_usd": 904.32
+              },
+              "ma_lab": {
+                "total_return_pct": -8.46,
+                "max_drawdown_pct": -10.96,
+                "sharpe": -0.53,
+                "sortino": -0.42,
+                "profit_factor": 0.32,
+                "trades": 8,
+                "win_rate_pct": 25.0,
+                "exposure_pct": 29.46,
+                "total_fees_usd": 612.65
+              },
+              "buy_and_hold_pct": 40.94,
+              "beats_ma": false
+            },
+            "GOOGL": {
+              "candidate": {
+                "total_return_pct": 21.74,
+                "max_drawdown_pct": -5.34,
+                "sharpe": 1.11,
+                "sortino": 1.37,
+                "profit_factor": 3.97,
+                "trades": 9,
+                "win_rate_pct": 55.56,
+                "exposure_pct": 33.95,
+                "total_fees_usd": 812.93
+              },
+              "ma_lab": {
+                "total_return_pct": 37.29,
+                "max_drawdown_pct": -8.46,
+                "sharpe": 1.3,
+                "sortino": 1.62,
+                "profit_factor": 10.8,
+                "trades": 5,
+                "win_rate_pct": 60.0,
+                "exposure_pct": 52.09,
+                "total_fees_usd": 537.81
+              },
+              "buy_and_hold_pct": 71.92,
+              "beats_ma": false
+            }
+          }
+        }
+      },
+      "beats_ma_both_halves": false
+    }
+  }
+}

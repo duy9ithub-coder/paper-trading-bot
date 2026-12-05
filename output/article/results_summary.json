@@ -1,0 +1,406 @@
+{
+  "symbols": {
+    "AAPL": {
+      "MA": {
+        "mode": "MA",
+        "final_equity": 100283.43,
+        "total_return_pct": 0.28,
+        "max_drawdown_pct": -0.3,
+        "trades": 16,
+        "wins": 5,
+        "win_rate_pct": 31.2
+      },
+      "RSI": {
+        "mode": "RSI",
+        "final_equity": 100437.51,
+        "total_return_pct": 0.44,
+        "max_drawdown_pct": -0.32,
+        "trades": 16,
+        "wins": 12,
+        "win_rate_pct": 75.0
+      },
+      "COMBINED": {
+        "mode": "COMBINED",
+        "final_equity": 100386.26,
+        "total_return_pct": 0.39,
+        "max_drawdown_pct": -0.24,
+        "trades": 35,
+        "wins": 23,
+        "win_rate_pct": 65.7
+      },
+      "_buy_hold_pct": 124.01,
+      "_bars": 1255,
+      "_from": "2021-11-24",
+      "_to": "2026-11-24"
+    },
+    "MSFT": {
+      "MA": {
+        "mode": "MA",
+        "final_equity": 100033.81,
+        "total_return_pct": 0.03,
+        "max_drawdown_pct": -0.35,
+        "trades": 13,
+        "wins": 5,
+        "win_rate_pct": 38.5
+      },
+      "RSI": {
+        "mode": "RSI",
+        "final_equity": 100302.74,
+        "total_return_pct": 0.3,
+        "max_drawdown_pct": -0.18,
+        "trades": 15,
+        "wins": 10,
+        "win_rate_pct": 66.7
+      },
+      "COMBINED": {
+        "mode": "COMBINED",
+        "final_equity": 100242.53,
+        "total_return_pct": 0.24,
+        "max_drawdown_pct": -0.29,
+        "trades": 33,
+        "wins": 21,
+        "win_rate_pct": 63.6
+      },
+      "_buy_hold_pct": 53.0,
+      "_bars": 1255,
+      "_from": "2021-11-24",
+      "_to": "2026-11-24"
+    },
+    "NVDA": {
+      "MA": {
+        "mode": "MA",
+        "final_equity": 101664.32,
+        "total_return_pct": 1.66,
+        "max_drawdown_pct": -0.72,
+        "trades": 14,
+        "wins": 7,
+        "win_rate_pct": 50.0
+      },
+      "RSI": {
+        "mode": "RSI",
+        "final_equity": 100793.6,
+        "total_return_pct": 0.79,
+        "max_drawdown_pct": -0.42,
+        "trades": 14,
+        "wins": 11,
+        "win_rate_pct": 78.6
+      },
+      "COMBINED": {
+        "mode": "COMBINED",
+        "final_equity": 100192.66,
+        "total_return_pct": 0.19,
+        "max_drawdown_pct": -0.59,
+        "trades": 30,
+        "wins": 19,
+        "win_rate_pct": 63.3
+      },
+      "_buy_hold_pct": 377.64,
+      "_bars": 1255,
+      "_from": "2021-11-24",
+      "_to": "2026-11-24"
+    },
+    "AMZN": {
+      "MA": {
+        "mode": "MA",
+        "final_equity": 99959.1,
+        "total_return_pct": -0.04,
+        "max_drawdown_pct": -0.38,
+        "trades": 13,
+        "wins": 6,
+        "win_rate_pct": 46.2
+      },
+      "RSI": {
+        "mode": "RSI",
+        "final_equity": 100165.22,
+        "total_return_pct": 0.17,
+        "max_drawdown_pct": -0.56,
+        "trades": 13,
+        "wins": 9,
+        "win_rate_pct": 69.2
+      },
+      "COMBINED": {
+        "mode": "COMBINED",
+        "final_equity": 100209.3,
+        "total_return_pct": 0.21,
+        "max_drawdown_pct": -0.49,
+        "trades": 31,
+        "wins": 20,
+        "win_rate_pct": 64.5
+      },
+      "_buy_hold_pct": 40.93,
+      "_bars": 1255,
+      "_from": "2021-11-24",
+      "_to": "2026-11-24"
+    },
+    "GOOGL": {
+      "MA": {
+        "mode": "MA",
+        "final_equity": 100730.67,
+        "total_return_pct": 0.73,
+        "max_drawdown_pct": -0.39,
+        "trades": 14,
+        "wins": 6,
+        "win_rate_pct": 42.9
+      },
+      "RSI": {
+        "mode": "RSI",
+        "final_equity": 100368.43,
+        "total_return_pct": 0.37,
+        "max_drawdown_pct": -0.38,
+        "trades": 15,
+        "wins": 9,
+        "win_rate_pct": 60.0
+      },
+      "COMBINED": {
+        "mode": "COMBINED",
+        "final_equity": 100426.44,
+        "total_return_pct": 0.43,
+        "max_drawdown_pct": -0.27,
+        "trades": 34,
+        "wins": 18,
+        "win_rate_pct": 52.9
+      },
+      "_buy_hold_pct": 92.79,
+      "_bars": 1255,
+      "_from": "2021-11-24",
+      "_to": "2026-11-24"
+    }
+  },
+  "portfolio": {
+    "MA": {
+      "mode": "MA",
+      "final_equity": 100975.83,
+      "total_return_pct": 0.98,
+      "max_drawdown_pct": -0.61,
+      "trades": 70,
+      "wins": 29,
+      "win_rate_pct": 41.4
+    },
+    "RSI": {
+      "mode": "RSI",
+      "final_equity": 100645.28,
+      "total_return_pct": 0.65,
+      "max_drawdown_pct": -0.52,
+      "trades": 73,
+      "wins": 51,
+      "win_rate_pct": 69.9
+    },
+    "COMBINED": {
+      "mode": "COMBINED",
+      "final_equity": 100484.54,
+      "total_return_pct": 0.48,
+      "max_drawdown_pct": -0.49,
+      "trades": 163,
+      "wins": 101,
+      "win_rate_pct": 62.0
+    },
+    "_buy_hold_pct_equal_weight": 137.67
+  },
+  "signal_counts": {
+    "AAPL": {
+      "MA": 31,
+      "RSI": 351
+    },
+    "MSFT": {
+      "MA": 26,
+      "RSI": 324
+    },
+    "NVDA": {
+      "MA": 28,
+      "RSI": 311
+    },
+    "AMZN": {
+      "MA": 25,
+      "RSI": 273
+    },
+    "GOOGL": {
+      "MA": 28,
+      "RSI": 332
+    }
+  },
+  "window_analysis": {
+    "per_symbol": {
+      "AAPL": {
+        "bars_in_100d_window_min": 1,
+        "bars_in_100d_window_mean": 67.7,
+        "bars_in_100d_window_max": 72,
+        "signal_comparison_windowed_vs_full": {
+          "windowed_signals": 382,
+          "full_history_signals": 382,
+          "matched": 382,
+          "windowed_only": 0,
+          "full_history_only": 0,
+          "agreement_pct": 100.0
+        },
+        "by_strategy": {
+          "MA": {
+            "windowed_signals": 31,
+            "full_history_signals": 31,
+            "matched": 31,
+            "windowed_only": 0,
+            "full_history_only": 0,
+            "agreement_pct": 100.0
+          },
+          "RSI": {
+            "windowed_signals": 351,
+            "full_history_signals": 351,
+            "matched": 351,
+            "windowed_only": 0,
+            "full_history_only": 0,
+            "agreement_pct": 100.0
+          }
+        }
+      },
+      "MSFT": {
+        "bars_in_100d_window_min": 1,
+        "bars_in_100d_window_mean": 67.7,
+        "bars_in_100d_window_max": 72,
+        "signal_comparison_windowed_vs_full": {
+          "windowed_signals": 350,
+          "full_history_signals": 350,
+          "matched": 350,
+          "windowed_only": 0,
+          "full_history_only": 0,
+          "agreement_pct": 100.0
+        },
+        "by_strategy": {
+          "MA": {
+            "windowed_signals": 26,
+            "full_history_signals": 26,
+            "matched": 26,
+            "windowed_only": 0,
+            "full_history_only": 0,
+            "agreement_pct": 100.0
+          },
+          "RSI": {
+            "windowed_signals": 324,
+            "full_history_signals": 324,
+            "matched": 324,
+            "windowed_only": 0,
+            "full_history_only": 0,
+            "agreement_pct": 100.0
+          }
+        }
+      },
+      "NVDA": {
+        "bars_in_100d_window_min": 1,
+        "bars_in_100d_window_mean": 67.7,
+        "bars_in_100d_window_max": 72,
+        "signal_comparison_windowed_vs_full": {
+          "windowed_signals": 339,
+          "full_history_signals": 339,
+          "matched": 339,
+          "windowed_only": 0,
+          "full_history_only": 0,
+          "agreement_pct": 100.0
+        },
+        "by_strategy": {
+          "MA": {
+            "windowed_signals": 28,
+            "full_history_signals": 28,
+            "matched": 28,
+            "windowed_only": 0,
+            "full_history_only": 0,
+            "agreement_pct": 100.0
+          },
+          "RSI": {
+            "windowed_signals": 311,
+            "full_history_signals": 311,
+            "matched": 311,
+            "windowed_only": 0,
+            "full_history_only": 0,
+            "agreement_pct": 100.0
+          }
+        }
+      },
+      "AMZN": {
+        "bars_in_100d_window_min": 1,
+        "bars_in_100d_window_mean": 67.7,
+        "bars_in_100d_window_max": 72,
+        "signal_comparison_windowed_vs_full": {
+          "windowed_signals": 298,
+          "full_history_signals": 298,
+          "matched": 298,
+          "windowed_only": 0,
+          "full_history_only": 0,
+          "agreement_pct": 100.0
+        },
+        "by_strategy": {
+          "MA": {
+            "windowed_signals": 25,
+            "full_history_signals": 25,
+            "matched": 25,
+            "windowed_only": 0,
+            "full_history_only": 0,
+            "agreement_pct": 100.0
+          },
+          "RSI": {
+            "windowed_signals": 273,
+            "full_history_signals": 273,
+            "matched": 273,
+            "windowed_only": 0,
+            "full_history_only": 0,
+            "agreement_pct": 100.0
+          }
+        }
+      },
+      "GOOGL": {
+        "bars_in_100d_window_min": 1,
+        "bars_in_100d_window_mean": 67.7,
+        "bars_in_100d_window_max": 72,
+        "signal_comparison_windowed_vs_full": {
+          "windowed_signals": 360,
+          "full_history_signals": 360,
+          "matched": 360,
+          "windowed_only": 0,
+          "full_history_only": 0,
+          "agreement_pct": 100.0
+        },
+        "by_strategy": {
+          "MA": {
+            "windowed_signals": 28,
+            "full_history_signals": 28,
+            "matched": 28,
+            "windowed_only": 0,
+            "full_history_only": 0,
+            "agreement_pct": 100.0
+          },
+          "RSI": {
+            "windowed_signals": 332,
+            "full_history_signals": 332,
+            "matched": 332,
+            "windowed_only": 0,
+            "full_history_only": 0,
+            "agreement_pct": 100.0
+          }
+        }
+      }
+    },
+    "overall": {
+      "bars_in_100d_window_min": 1,
+      "bars_in_100d_window_mean": 67.7,
+      "bars_in_100d_window_max": 72,
+      "decision_days_total": 6275
+    }
+  },
+  "meta": {
+    "mode": "article-faithful",
+    "logic": {
+      "data_window": "100 ngay LICH truot (DataManager cua bai)",
+      "ma": "SMA20/SMA50, su kien cat, confidence 0.7",
+      "rsi": "Cutler (rolling mean gain/loss, period 14), theo TRANG THAI: <30 BUY, >70 SELL, confidence 0.65",
+      "confidence_filter": "trung binh nhom >= 0.5",
+      "sizing": "qty = max(1, floor(min(buying_power*2%, $1000)/gia))",
+      "stop_loss": null,
+      "bollinger": "bo qua — bai chi co khung rong"
+    },
+    "assumptions": {
+      "start_equity_per_symbol_standalone": 100000.0,
+      "portfolio": "100k chia deu 5 ma (20k/ma), equity = tong 5 chan",
+      "fee_pct_per_side": 0.1,
+      "fee_note": "phi 0.1%/chieu la gia dinh cua project de doi chieu cong bang, khong phai cua bai goc",
+      "execution": "signal at close of bar i, fill at open of bar i+1",
+      "long_only": true
+    }
+  }
+}

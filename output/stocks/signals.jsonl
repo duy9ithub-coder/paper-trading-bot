@@ -1,0 +1,719 @@
+{"ts": 1641513600, "iso": "2022-01-07T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 301.36, "details": {"mid": 317.54, "upper": 335.42, "lower": 299.67}}
+{"ts": 1641772800, "iso": "2022-01-10T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 137.36, "details": {"mid": 142.33, "upper": 148.96, "lower": 135.69}}
+{"ts": 1641859200, "iso": "2022-01-11T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 165.36, "details": {"mid": 168.04, "upper": 174.26, "lower": 161.81}}
+{"ts": 1642982400, "iso": "2022-01-24T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 129.57, "details": {"mid": 138.57, "upper": 148.91, "lower": 128.23}}
+{"ts": 1642982400, "iso": "2022-01-24T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "BUY", "price": 284.41, "details": {"rsi": 30.23, "prev_rsi": 29.81}}
+{"ts": 1642982400, "iso": "2022-01-24T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 23.27, "details": {"mid": 27.45, "upper": 31.90, "lower": 23.00}}
+{"ts": 1643068800, "iso": "2022-01-25T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 155.95, "details": {"mid": 168.25, "upper": 180.67, "lower": 155.84}}
+{"ts": 1643155200, "iso": "2022-01-26T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "BUY", "price": 128.01, "details": {"rsi": 31.88, "prev_rsi": 25.31}}
+{"ts": 1643155200, "iso": "2022-01-26T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 128.01, "details": {"mid": 136.66, "upper": 147.89, "lower": 125.44}}
+{"ts": 1643155200, "iso": "2022-01-26T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "BUY", "price": 284.73, "details": {"rsi": 35.65, "prev_rsi": 26.33}}
+{"ts": 1643155200, "iso": "2022-01-26T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 22.67, "details": {"mid": 26.64, "upper": 31.48, "lower": 21.80}}
+{"ts": 1643241600, "iso": "2022-01-27T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 139.64, "details": {"mid": 157.57, "upper": 178.32, "lower": 136.82}}
+{"ts": 1643328000, "iso": "2022-01-28T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "BUY", "price": 143.98, "details": {"rsi": 31.34, "prev_rsi": 22.50}}
+{"ts": 1643328000, "iso": "2022-01-28T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "BUY", "price": 22.74, "details": {"rsi": 32.38, "prev_rsi": 26.21}}
+{"ts": 1643846400, "iso": "2022-02-03T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 141.74, "details": {"mid": 134.76, "upper": 144.88, "lower": 124.64}}
+{"ts": 1645660800, "iso": "2022-02-24T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 283.28, "details": {"mid": 288.01, "upper": 304.17, "lower": 271.84}}
+{"ts": 1646697600, "iso": "2022-03-08T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 125.91, "details": {"mid": 132.45, "upper": 140.34, "lower": 124.57}}
+{"ts": 1646697600, "iso": "2022-03-08T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 21.43, "details": {"mid": 24.01, "upper": 26.92, "lower": 21.11}}
+{"ts": 1646784000, "iso": "2022-03-09T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 139.28, "details": {"mid": 150.69, "upper": 164.28, "lower": 137.10}}
+{"ts": 1646784000, "iso": "2022-03-09T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 277.43, "details": {"mid": 281.85, "upper": 297.59, "lower": 266.10}}
+{"ts": 1647302400, "iso": "2022-03-15T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 151.57, "details": {"mid": 159.12, "upper": 170.09, "lower": 148.16}}
+{"ts": 1647820800, "iso": "2022-03-21T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 161.49, "details": {"mid": 148.89, "upper": 162.69, "lower": 135.09}}
+{"ts": 1647907200, "iso": "2022-03-22T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 26.42, "details": {"mid": 23.55, "upper": 26.71, "lower": 20.39}}
+{"ts": 1647993600, "iso": "2022-03-23T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 136.97, "details": {"mid": 131.67, "upper": 138.82, "lower": 124.53}}
+{"ts": 1648166400, "iso": "2022-03-25T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 170.75, "details": {"mid": 159.31, "upper": 171.25, "lower": 147.38}}
+{"ts": 1648166400, "iso": "2022-03-25T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 140.34, "details": {"mid": 132.47, "upper": 141.29, "lower": 123.65}}
+{"ts": 1648166400, "iso": "2022-03-25T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 27.58, "details": {"mid": 24.11, "upper": 28.16, "lower": 20.05}}
+{"ts": 1648425600, "iso": "2022-03-28T00:00:00Z", "symbol": "AMZN", "strategy": "MA", "side": "BUY", "price": 168.99, "details": {"sma20": 152.49, "sma50": 152.00}}
+{"ts": 1648425600, "iso": "2022-03-28T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "BUY", "price": 28.10, "details": {"sma20": 24.30, "sma50": 24.28}}
+{"ts": 1648684800, "iso": "2022-03-31T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "BUY", "price": 137.76, "details": {"sma20": 133.82, "sma50": 133.73}}
+{"ts": 1649030400, "iso": "2022-04-04T00:00:00Z", "symbol": "MSFT", "strategy": "MA", "side": "BUY", "price": 302.88, "details": {"sma20": 286.89, "sma50": 286.42}}
+{"ts": 1649116800, "iso": "2022-04-05T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "BUY", "price": 171.09, "details": {"sma20": 163.90, "sma50": 163.77}}
+{"ts": 1649808000, "iso": "2022-04-13T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 128.67, "details": {"mid": 136.12, "upper": 145.16, "lower": 127.07}}
+{"ts": 1649808000, "iso": "2022-04-13T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 276.58, "details": {"mid": 290.53, "upper": 308.41, "lower": 272.65}}
+{"ts": 1649808000, "iso": "2022-04-13T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 22.11, "details": {"mid": 25.65, "upper": 29.95, "lower": 21.35}}
+{"ts": 1650240000, "iso": "2022-04-18T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 126.47, "details": {"mid": 135.35, "upper": 146.19, "lower": 124.50}}
+{"ts": 1650240000, "iso": "2022-04-18T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 269.75, "details": {"mid": 288.83, "upper": 310.67, "lower": 266.99}}
+{"ts": 1650585600, "iso": "2022-04-22T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "SELL", "price": 19.44, "details": {"sma20": 24.07, "sma50": 24.07}}
+{"ts": 1650844800, "iso": "2022-04-25T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "SELL", "price": 121.91, "details": {"sma20": 131.79, "sma50": 132.08}}
+{"ts": 1650844800, "iso": "2022-04-25T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 121.91, "details": {"mid": 131.79, "upper": 145.85, "lower": 117.72}}
+{"ts": 1650931200, "iso": "2022-04-26T00:00:00Z", "symbol": "MSFT", "strategy": "MA", "side": "SELL", "price": 259.85, "details": {"sma20": 281.92, "sma50": 281.93}}
+{"ts": 1651017600, "iso": "2022-04-27T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 153.02, "details": {"mid": 164.55, "upper": 176.30, "lower": 152.81}}
+{"ts": 1651017600, "iso": "2022-04-27T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 138.17, "details": {"mid": 154.33, "upper": 170.84, "lower": 137.82}}
+{"ts": 1651104000, "iso": "2022-04-28T00:00:00Z", "symbol": "AMZN", "strategy": "MA", "side": "SELL", "price": 144.60, "details": {"sma20": 153.24, "sma50": 153.39}}
+{"ts": 1651104000, "iso": "2022-04-28T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "BUY", "price": 117.41, "details": {"rsi": 36.62, "prev_rsi": 29.19}}
+{"ts": 1651104000, "iso": "2022-04-28T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 117.41, "details": {"mid": 128.10, "upper": 143.83, "lower": 112.37}}
+{"ts": 1651104000, "iso": "2022-04-28T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "BUY", "price": 19.70, "details": {"rsi": 38.09, "prev_rsi": 29.73}}
+{"ts": 1651536000, "iso": "2022-05-03T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "SELL", "price": 155.86, "details": {"sma20": 161.31, "sma50": 161.71}}
+{"ts": 1651536000, "iso": "2022-05-03T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 124.25, "details": {"mid": 147.15, "upper": 170.06, "lower": 124.24}}
+{"ts": 1651622400, "iso": "2022-05-04T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "BUY", "price": 125.93, "details": {"rsi": 31.59, "prev_rsi": 29.46}}
+{"ts": 1651795200, "iso": "2022-05-06T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 114.77, "details": {"mid": 140.98, "upper": 168.44, "lower": 113.51}}
+{"ts": 1652140800, "iso": "2022-05-10T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 151.22, "details": {"mid": 158.01, "upper": 167.87, "lower": 148.14}}
+{"ts": 1652140800, "iso": "2022-05-10T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 259.15, "details": {"mid": 269.26, "upper": 282.01, "lower": 256.52}}
+{"ts": 1652140800, "iso": "2022-05-10T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 17.52, "details": {"mid": 19.77, "upper": 22.71, "lower": 16.83}}
+{"ts": 1652400000, "iso": "2022-05-13T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 143.98, "details": {"mid": 154.76, "upper": 168.23, "lower": 141.28}}
+{"ts": 1652400000, "iso": "2022-05-13T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "BUY", "price": 113.06, "details": {"rsi": 32.64, "prev_rsi": 24.26}}
+{"ts": 1652400000, "iso": "2022-05-13T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 251.10, "details": {"mid": 265.78, "upper": 284.51, "lower": 247.04}}
+{"ts": 1653004800, "iso": "2022-05-20T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 134.66, "details": {"mid": 149.07, "upper": 165.33, "lower": 132.81}}
+{"ts": 1653523200, "iso": "2022-05-26T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 106.78, "details": {"mid": 112.19, "upper": 120.09, "lower": 104.28}}
+{"ts": 1654214400, "iso": "2022-06-03T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 122.35, "details": {"mid": 112.02, "upper": 124.25, "lower": 99.79}}
+{"ts": 1654214400, "iso": "2022-06-03T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 18.64, "details": {"mid": 17.52, "upper": 19.41, "lower": 15.64}}
+{"ts": 1655164800, "iso": "2022-06-14T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 129.94, "details": {"mid": 140.14, "upper": 151.15, "lower": 129.14}}
+{"ts": 1655164800, "iso": "2022-06-14T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 235.65, "details": {"mid": 253.16, "upper": 271.59, "lower": 234.72}}
+{"ts": 1655164800, "iso": "2022-06-14T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 15.77, "details": {"mid": 17.62, "upper": 19.84, "lower": 15.40}}
+{"ts": 1658102400, "iso": "2022-07-18T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "BUY", "price": 108.00, "details": {"sma20": 111.73, "sma50": 111.52}}
+{"ts": 1658275200, "iso": "2022-07-20T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "BUY", "price": 149.79, "details": {"sma20": 140.60, "sma50": 140.12}}
+{"ts": 1658275200, "iso": "2022-07-20T00:00:00Z", "symbol": "AMZN", "strategy": "MA", "side": "BUY", "price": 122.77, "details": {"sma20": 112.66, "sma50": 112.11}}
+{"ts": 1658361600, "iso": "2022-07-21T00:00:00Z", "symbol": "MSFT", "strategy": "MA", "side": "BUY", "price": 255.27, "details": {"sma20": 251.20, "sma50": 251.02}}
+{"ts": 1658448000, "iso": "2022-07-22T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 150.81, "details": {"mid": 142.35, "upper": 152.81, "lower": 131.90}}
+{"ts": 1658448000, "iso": "2022-07-22T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 122.42, "details": {"mid": 113.94, "upper": 123.90, "lower": 103.99}}
+{"ts": 1658448000, "iso": "2022-07-22T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 17.25, "details": {"mid": 15.93, "upper": 17.92, "lower": 13.94}}
+{"ts": 1658793600, "iso": "2022-07-26T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "SELL", "price": 104.03, "details": {"sma20": 111.05, "sma50": 111.06}}
+{"ts": 1658793600, "iso": "2022-07-26T00:00:00Z", "symbol": "MSFT", "strategy": "MA", "side": "SELL", "price": 242.79, "details": {"sma20": 250.21, "sma50": 250.78}}
+{"ts": 1658880000, "iso": "2022-07-27T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "BUY", "price": 111.99, "details": {"sma20": 111.10, "sma50": 111.00}}
+{"ts": 1658966400, "iso": "2022-07-28T00:00:00Z", "symbol": "MSFT", "strategy": "MA", "side": "BUY", "price": 266.42, "details": {"sma20": 251.58, "sma50": 251.23}}
+{"ts": 1659312000, "iso": "2022-08-01T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 158.08, "details": {"rsi": 68.06, "prev_rsi": 70.17}}
+{"ts": 1659312000, "iso": "2022-08-01T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 158.08, "details": {"mid": 147.59, "upper": 158.85, "lower": 136.34}}
+{"ts": 1659312000, "iso": "2022-08-01T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 267.96, "details": {"mid": 253.62, "upper": 269.56, "lower": 237.68}}
+{"ts": 1659398400, "iso": "2022-08-02T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 134.16, "details": {"mid": 119.36, "upper": 135.08, "lower": 103.64}}
+{"ts": 1659571200, "iso": "2022-08-04T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 162.28, "details": {"mid": 150.58, "upper": 163.36, "lower": 137.80}}
+{"ts": 1659571200, "iso": "2022-08-04T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "BUY", "price": 19.14, "details": {"sma20": 16.99, "sma50": 16.88}}
+{"ts": 1659657600, "iso": "2022-08-05T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 162.06, "details": {"rsi": 69.66, "prev_rsi": 70.17}}
+{"ts": 1659657600, "iso": "2022-08-05T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "SELL", "price": 140.80, "details": {"rsi": 69.52, "prev_rsi": 72.32}}
+{"ts": 1659657600, "iso": "2022-08-05T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 140.80, "details": {"mid": 123.20, "upper": 144.63, "lower": 101.76}}
+{"ts": 1660867200, "iso": "2022-08-19T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 168.11, "details": {"rsi": 67.76, "prev_rsi": 75.32}}
+{"ts": 1661731200, "iso": "2022-08-29T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 129.79, "details": {"mid": 138.51, "upper": 147.35, "lower": 129.67}}
+{"ts": 1661904000, "iso": "2022-08-31T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 107.20, "details": {"mid": 115.20, "upper": 123.62, "lower": 106.78}}
+{"ts": 1661904000, "iso": "2022-08-31T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 252.55, "details": {"mid": 271.04, "upper": 289.68, "lower": 252.40}}
+{"ts": 1661990400, "iso": "2022-09-01T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 154.82, "details": {"mid": 163.82, "upper": 174.03, "lower": 153.60}}
+{"ts": 1662422400, "iso": "2022-09-06T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 13.41, "details": {"mid": 16.82, "upper": 20.27, "lower": 13.37}}
+{"ts": 1662508800, "iso": "2022-09-07T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "BUY", "price": 249.29, "details": {"rsi": 36.81, "prev_rsi": 29.89}}
+{"ts": 1662508800, "iso": "2022-09-07T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "SELL", "price": 13.66, "details": {"sma20": 16.65, "sma50": 16.67}}
+{"ts": 1662508800, "iso": "2022-09-07T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "BUY", "price": 13.66, "details": {"rsi": 30.58, "prev_rsi": 28.04}}
+{"ts": 1662681600, "iso": "2022-09-09T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "SELL", "price": 109.61, "details": {"sma20": 112.46, "sma50": 112.70}}
+{"ts": 1663113600, "iso": "2022-09-14T00:00:00Z", "symbol": "MSFT", "strategy": "MA", "side": "SELL", "price": 243.62, "details": {"sma20": 258.66, "sma50": 260.39}}
+{"ts": 1663545600, "iso": "2022-09-19T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "SELL", "price": 151.40, "details": {"sma20": 155.82, "sma50": 156.37}}
+{"ts": 1663632000, "iso": "2022-09-20T00:00:00Z", "symbol": "AMZN", "strategy": "MA", "side": "SELL", "price": 122.19, "details": {"sma20": 129.16, "sma50": 129.67}}
+{"ts": 1663804800, "iso": "2022-09-22T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "BUY", "price": 99.20, "details": {"rsi": 32.41, "prev_rsi": 29.81}}
+{"ts": 1663804800, "iso": "2022-09-22T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "BUY", "price": 232.76, "details": {"rsi": 30.82, "prev_rsi": 27.72}}
+{"ts": 1664150400, "iso": "2022-09-26T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 115.15, "details": {"mid": 125.63, "upper": 136.96, "lower": 114.30}}
+{"ts": 1664236800, "iso": "2022-09-27T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "BUY", "price": 12.37, "details": {"rsi": 31.45, "prev_rsi": 28.90}}
+{"ts": 1664323200, "iso": "2022-09-28T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "BUY", "price": 99.11, "details": {"rsi": 36.94, "prev_rsi": 28.70}}
+{"ts": 1664323200, "iso": "2022-09-28T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "BUY", "price": 232.85, "details": {"rsi": 35.49, "prev_rsi": 27.81}}
+{"ts": 1664755200, "iso": "2022-10-03T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "BUY", "price": 139.61, "details": {"rsi": 36.06, "prev_rsi": 28.54}}
+{"ts": 1664755200, "iso": "2022-10-03T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 139.61, "details": {"mid": 149.06, "upper": 159.96, "lower": 138.16}}
+{"ts": 1664755200, "iso": "2022-10-03T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "BUY", "price": 232.53, "details": {"rsi": 40.36, "prev_rsi": 29.34}}
+{"ts": 1665532800, "iso": "2022-10-12T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 218.05, "details": {"mid": 230.88, "upper": 243.96, "lower": 217.79}}
+{"ts": 1665532800, "iso": "2022-10-12T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 11.46, "details": {"mid": 12.54, "upper": 13.69, "lower": 11.38}}
+{"ts": 1665964800, "iso": "2022-10-17T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 113.79, "details": {"mid": 115.60, "upper": 122.89, "lower": 108.30}}
+{"ts": 1666742400, "iso": "2022-10-26T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 146.38, "details": {"mid": 140.75, "upper": 148.42, "lower": 133.07}}
+{"ts": 1666742400, "iso": "2022-10-26T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 94.04, "details": {"mid": 98.39, "upper": 103.08, "lower": 93.70}}
+{"ts": 1666915200, "iso": "2022-10-28T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 95.38, "details": {"mid": 98.16, "upper": 103.65, "lower": 92.67}}
+{"ts": 1667174400, "iso": "2022-10-31T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 150.29, "details": {"mid": 142.25, "upper": 151.77, "lower": 132.74}}
+{"ts": 1667174400, "iso": "2022-10-31T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 13.45, "details": {"mid": 12.42, "upper": 13.89, "lower": 10.95}}
+{"ts": 1667520000, "iso": "2022-11-04T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 90.98, "details": {"mid": 109.00, "upper": 128.21, "lower": 89.80}}
+{"ts": 1667520000, "iso": "2022-11-04T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "BUY", "price": 85.76, "details": {"rsi": 35.40, "prev_rsi": 29.18}}
+{"ts": 1667520000, "iso": "2022-11-04T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 85.76, "details": {"mid": 95.20, "upper": 106.06, "lower": 84.33}}
+{"ts": 1667520000, "iso": "2022-11-04T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 213.84, "details": {"mid": 224.18, "upper": 241.06, "lower": 207.30}}
+{"ts": 1668038400, "iso": "2022-11-10T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "BUY", "price": 96.63, "details": {"rsi": 40.66, "prev_rsi": 23.39}}
+{"ts": 1668038400, "iso": "2022-11-10T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "BUY", "price": 15.69, "details": {"sma20": 13.14, "sma50": 12.98}}
+{"ts": 1668556800, "iso": "2022-11-16T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 15.85, "details": {"rsi": 63.84, "prev_rsi": 71.98}}
+{"ts": 1668556800, "iso": "2022-11-16T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 15.85, "details": {"mid": 14.04, "upper": 16.73, "lower": 11.36}}
+{"ts": 1668988800, "iso": "2022-11-21T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "BUY", "price": 145.30, "details": {"sma20": 143.99, "sma50": 143.91}}
+{"ts": 1669680000, "iso": "2022-11-29T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "SELL", "price": 138.59, "details": {"sma20": 143.03, "sma50": 143.31}}
+{"ts": 1669766400, "iso": "2022-11-30T00:00:00Z", "symbol": "MSFT", "strategy": "MA", "side": "BUY", "price": 247.13, "details": {"sma20": 229.96, "sma50": 229.32}}
+{"ts": 1669852800, "iso": "2022-12-01T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "BUY", "price": 145.60, "details": {"sma20": 143.09, "sma50": 143.04}}
+{"ts": 1670371200, "iso": "2022-12-07T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "BUY", "price": 94.05, "details": {"sma20": 96.09, "sma50": 95.78}}
+{"ts": 1670976000, "iso": "2022-12-14T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 17.62, "details": {"mid": 16.43, "upper": 17.96, "lower": 14.89}}
+{"ts": 1671148800, "iso": "2022-12-16T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 89.41, "details": {"mid": 95.23, "upper": 101.15, "lower": 89.31}}
+{"ts": 1671408000, "iso": "2022-12-19T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "SELL", "price": 129.95, "details": {"sma20": 141.31, "sma50": 141.97}}
+{"ts": 1671494400, "iso": "2022-12-20T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 129.88, "details": {"mid": 140.53, "upper": 151.22, "lower": 129.85}}
+{"ts": 1671494400, "iso": "2022-12-20T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 85.19, "details": {"mid": 91.07, "upper": 97.39, "lower": 84.75}}
+{"ts": 1671494400, "iso": "2022-12-20T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "SELL", "price": 88.18, "details": {"sma20": 94.46, "sma50": 94.52}}
+{"ts": 1671494400, "iso": "2022-12-20T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 88.18, "details": {"mid": 94.46, "upper": 101.79, "lower": 87.12}}
+{"ts": 1672272000, "iso": "2022-12-29T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "BUY", "price": 127.24, "details": {"rsi": 36.86, "prev_rsi": 29.73}}
+{"ts": 1672272000, "iso": "2022-12-29T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 14.55, "details": {"mid": 16.24, "upper": 18.44, "lower": 14.03}}
+{"ts": 1672963200, "iso": "2023-01-06T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 217.87, "details": {"mid": 233.68, "upper": 251.13, "lower": 216.23}}
+{"ts": 1673308800, "iso": "2023-01-10T00:00:00Z", "symbol": "MSFT", "strategy": "MA", "side": "SELL", "price": 221.67, "details": {"sma20": 231.90, "sma50": 231.94}}
+{"ts": 1673395200, "iso": "2023-01-11T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "SELL", "price": 15.95, "details": {"sma20": 15.54, "sma50": 15.57}}
+{"ts": 1673913600, "iso": "2023-01-17T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 96.05, "details": {"mid": 87.44, "upper": 96.88, "lower": 77.99}}
+{"ts": 1673913600, "iso": "2023-01-17T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 90.43, "details": {"mid": 88.04, "upper": 91.31, "lower": 84.77}}
+{"ts": 1674000000, "iso": "2023-01-18T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 17.32, "details": {"mid": 15.50, "upper": 17.65, "lower": 13.35}}
+{"ts": 1674518400, "iso": "2023-01-24T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 96.78, "details": {"mid": 89.76, "upper": 97.35, "lower": 82.17}}
+{"ts": 1674604800, "iso": "2023-01-25T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 139.27, "details": {"mid": 130.27, "upper": 140.60, "lower": 119.95}}
+{"ts": 1674604800, "iso": "2023-01-25T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 19.26, "details": {"mid": 16.14, "upper": 19.63, "lower": 12.66}}
+{"ts": 1674691200, "iso": "2023-01-26T00:00:00Z", "symbol": "AMZN", "strategy": "MA", "side": "BUY", "price": 99.22, "details": {"sma20": 91.43, "sma50": 91.30}}
+{"ts": 1674691200, "iso": "2023-01-26T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "BUY", "price": 19.74, "details": {"sma20": 16.43, "sma50": 16.33}}
+{"ts": 1675036800, "iso": "2023-01-30T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 19.10, "details": {"rsi": 62.75, "prev_rsi": 74.32}}
+{"ts": 1675209600, "iso": "2023-02-01T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "BUY", "price": 99.48, "details": {"sma20": 92.72, "sma50": 92.68}}
+{"ts": 1675382400, "iso": "2023-02-03T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "BUY", "price": 151.68, "details": {"sma20": 136.94, "sma50": 136.35}}
+{"ts": 1675382400, "iso": "2023-02-03T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "SELL", "price": 103.39, "details": {"rsi": 58.38, "prev_rsi": 76.66}}
+{"ts": 1675382400, "iso": "2023-02-03T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 103.39, "details": {"mid": 97.59, "upper": 109.61, "lower": 85.58}}
+{"ts": 1675382400, "iso": "2023-02-03T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 103.79, "details": {"rsi": 65.02, "prev_rsi": 71.86}}
+{"ts": 1675382400, "iso": "2023-02-03T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 103.79, "details": {"mid": 94.62, "upper": 105.32, "lower": 83.91}}
+{"ts": 1675382400, "iso": "2023-02-03T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 250.24, "details": {"mid": 233.94, "upper": 252.77, "lower": 215.11}}
+{"ts": 1675382400, "iso": "2023-02-03T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 21.03, "details": {"rsi": 67.95, "prev_rsi": 73.14}}
+{"ts": 1675641600, "iso": "2023-02-06T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 148.96, "details": {"rsi": 67.71, "prev_rsi": 74.28}}
+{"ts": 1675641600, "iso": "2023-02-06T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 148.96, "details": {"mid": 138.03, "upper": 151.48, "lower": 124.57}}
+{"ts": 1675728000, "iso": "2023-02-07T00:00:00Z", "symbol": "MSFT", "strategy": "MA", "side": "BUY", "price": 259.16, "details": {"sma20": 237.44, "sma50": 236.13}}
+{"ts": 1675814400, "iso": "2023-02-08T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 149.14, "details": {"rsi": 64.71, "prev_rsi": 70.66}}
+{"ts": 1675814400, "iso": "2023-02-08T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 258.36, "details": {"mid": 239.27, "upper": 259.53, "lower": 219.02}}
+{"ts": 1675987200, "iso": "2023-02-10T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 21.19, "details": {"rsi": 62.87, "prev_rsi": 72.57}}
+{"ts": 1676419200, "iso": "2023-02-15T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 22.69, "details": {"rsi": 68.31, "prev_rsi": 70.09}}
+{"ts": 1677196800, "iso": "2023-02-24T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 23.21, "details": {"mid": 21.49, "upper": 23.77, "lower": 19.21}}
+{"ts": 1678233600, "iso": "2023-03-08T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "SELL", "price": 93.36, "details": {"sma20": 92.50, "sma50": 92.94}}
+{"ts": 1678406400, "iso": "2023-03-10T00:00:00Z", "symbol": "AMZN", "strategy": "MA", "side": "SELL", "price": 90.73, "details": {"sma20": 95.22, "sma50": 95.26}}
+{"ts": 1679011200, "iso": "2023-03-17T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 98.95, "details": {"mid": 94.54, "upper": 99.06, "lower": 90.01}}
+{"ts": 1679011200, "iso": "2023-03-17T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 25.64, "details": {"mid": 23.24, "upper": 25.74, "lower": 20.74}}
+{"ts": 1679270400, "iso": "2023-03-20T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 264.35, "details": {"rsi": 62.03, "prev_rsi": 70.36}}
+{"ts": 1679270400, "iso": "2023-03-20T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 264.35, "details": {"mid": 249.27, "upper": 267.07, "lower": 231.47}}
+{"ts": 1679443200, "iso": "2023-03-22T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 155.18, "details": {"mid": 149.08, "upper": 156.88, "lower": 141.28}}
+{"ts": 1679443200, "iso": "2023-03-22T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 98.70, "details": {"mid": 95.01, "upper": 100.55, "lower": 89.47}}
+{"ts": 1679443200, "iso": "2023-03-22T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 102.40, "details": {"mid": 93.85, "upper": 103.33, "lower": 84.37}}
+{"ts": 1679616000, "iso": "2023-03-24T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 26.69, "details": {"rsi": 69.98, "prev_rsi": 74.09}}
+{"ts": 1679616000, "iso": "2023-03-24T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 26.69, "details": {"mid": 24.38, "upper": 27.20, "lower": 21.56}}
+{"ts": 1679875200, "iso": "2023-03-27T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "BUY", "price": 101.49, "details": {"sma20": 96.01, "sma50": 95.71}}
+{"ts": 1680480000, "iso": "2023-04-03T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 163.38, "details": {"mid": 154.08, "upper": 163.45, "lower": 144.72}}
+{"ts": 1680566400, "iso": "2023-04-04T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 162.85, "details": {"rsi": 69.62, "prev_rsi": 71.21}}
+{"ts": 1680566400, "iso": "2023-04-04T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 27.37, "details": {"rsi": 67.65, "prev_rsi": 73.50}}
+{"ts": 1680652800, "iso": "2023-04-05T00:00:00Z", "symbol": "AMZN", "strategy": "MA", "side": "BUY", "price": 101.10, "details": {"sma20": 98.38, "sma50": 98.31}}
+{"ts": 1682294400, "iso": "2023-04-24T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 106.21, "details": {"mid": 102.07, "upper": 107.00, "lower": 97.15}}
+{"ts": 1682467200, "iso": "2023-04-26T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 286.82, "details": {"mid": 277.96, "upper": 286.14, "lower": 269.78}}
+{"ts": 1682640000, "iso": "2023-04-28T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 105.45, "details": {"mid": 103.34, "upper": 108.37, "lower": 98.31}}
+{"ts": 1682899200, "iso": "2023-05-01T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 166.74, "details": {"mid": 162.50, "upper": 167.36, "lower": 157.64}}
+{"ts": 1682985600, "iso": "2023-05-02T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 296.57, "details": {"mid": 281.99, "upper": 298.78, "lower": 265.20}}
+{"ts": 1682985600, "iso": "2023-05-02T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 28.12, "details": {"mid": 27.16, "upper": 28.39, "lower": 25.94}}
+{"ts": 1683590400, "iso": "2023-05-09T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 168.89, "details": {"mid": 164.35, "upper": 170.75, "lower": 157.94}}
+{"ts": 1683590400, "iso": "2023-05-09T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 28.48, "details": {"mid": 27.44, "upper": 29.08, "lower": 25.81}}
+{"ts": 1683849600, "iso": "2023-05-12T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 110.26, "details": {"mid": 105.66, "upper": 111.38, "lower": 99.94}}
+{"ts": 1684454400, "iso": "2023-05-19T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "SELL", "price": 116.25, "details": {"rsi": 66.78, "prev_rsi": 71.98}}
+{"ts": 1684454400, "iso": "2023-05-19T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 116.25, "details": {"mid": 108.38, "upper": 117.81, "lower": 98.95}}
+{"ts": 1684454400, "iso": "2023-05-19T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 121.60, "details": {"mid": 109.96, "upper": 123.08, "lower": 96.83}}
+{"ts": 1684454400, "iso": "2023-05-19T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 31.17, "details": {"rsi": 69.15, "prev_rsi": 72.97}}
+{"ts": 1684713600, "iso": "2023-05-22T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 31.08, "details": {"mid": 28.68, "upper": 31.46, "lower": 25.89}}
+{"ts": 1684800000, "iso": "2023-05-23T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 306.80, "details": {"rsi": 63.33, "prev_rsi": 73.05}}
+{"ts": 1684886400, "iso": "2023-05-24T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 119.76, "details": {"rsi": 66.72, "prev_rsi": 71.76}}
+{"ts": 1685404800, "iso": "2023-05-30T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 122.50, "details": {"rsi": 68.72, "prev_rsi": 71.63}}
+{"ts": 1685491200, "iso": "2023-05-31T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "SELL", "price": 120.58, "details": {"rsi": 67.47, "prev_rsi": 70.38}}
+{"ts": 1685491200, "iso": "2023-05-31T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 319.58, "details": {"rsi": 67.79, "prev_rsi": 71.69}}
+{"ts": 1685491200, "iso": "2023-05-31T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 319.58, "details": {"mid": 306.62, "upper": 323.30, "lower": 289.94}}
+{"ts": 1685491200, "iso": "2023-05-31T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 37.71, "details": {"mid": 31.21, "upper": 38.96, "lower": 23.45}}
+{"ts": 1685923200, "iso": "2023-06-05T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 176.81, "details": {"rsi": 67.82, "prev_rsi": 72.95}}
+{"ts": 1685923200, "iso": "2023-06-05T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 176.81, "details": {"mid": 171.93, "upper": 177.58, "lower": 166.27}}
+{"ts": 1686009600, "iso": "2023-06-06T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 324.73, "details": {"rsi": 68.84, "prev_rsi": 72.31}}
+{"ts": 1686096000, "iso": "2023-06-07T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "SELL", "price": 121.23, "details": {"rsi": 60.32, "prev_rsi": 74.46}}
+{"ts": 1686096000, "iso": "2023-06-07T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 121.35, "details": {"rsi": 58.24, "prev_rsi": 72.87}}
+{"ts": 1686096000, "iso": "2023-06-07T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 37.36, "details": {"rsi": 64.29, "prev_rsi": 70.09}}
+{"ts": 1686873600, "iso": "2023-06-16T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 333.15, "details": {"rsi": 65.81, "prev_rsi": 73.00}}
+{"ts": 1686873600, "iso": "2023-06-16T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 333.15, "details": {"mid": 320.85, "upper": 337.34, "lower": 304.36}}
+{"ts": 1687305600, "iso": "2023-06-21T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 181.12, "details": {"rsi": 66.01, "prev_rsi": 70.19}}
+{"ts": 1687478400, "iso": "2023-06-23T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 42.08, "details": {"rsi": 67.26, "prev_rsi": 72.11}}
+{"ts": 1687737600, "iso": "2023-06-26T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 182.41, "details": {"rsi": 64.73, "prev_rsi": 70.09}}
+{"ts": 1687910400, "iso": "2023-06-28T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 119.05, "details": {"mid": 121.70, "upper": 126.05, "lower": 117.35}}
+{"ts": 1688342400, "iso": "2023-07-03T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 189.49, "details": {"mid": 182.21, "upper": 190.44, "lower": 173.98}}
+{"ts": 1688515200, "iso": "2023-07-05T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 188.38, "details": {"rsi": 68.41, "prev_rsi": 72.26}}
+{"ts": 1689033600, "iso": "2023-07-11T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 116.04, "details": {"mid": 119.83, "upper": 124.62, "lower": 115.04}}
+{"ts": 1689292800, "iso": "2023-07-14T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 45.33, "details": {"rsi": 69.73, "prev_rsi": 73.01}}
+{"ts": 1689552000, "iso": "2023-07-17T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 133.56, "details": {"mid": 129.37, "upper": 134.60, "lower": 124.13}}
+{"ts": 1689724800, "iso": "2023-07-19T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "SELL", "price": 120.88, "details": {"sma20": 119.65, "sma50": 119.94}}
+{"ts": 1689724800, "iso": "2023-07-19T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 345.55, "details": {"rsi": 65.19, "prev_rsi": 70.37}}
+{"ts": 1689724800, "iso": "2023-07-19T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 46.93, "details": {"mid": 43.13, "upper": 47.18, "lower": 39.09}}
+{"ts": 1689811200, "iso": "2023-07-20T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 190.15, "details": {"rsi": 63.06, "prev_rsi": 70.15}}
+{"ts": 1689811200, "iso": "2023-07-20T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 337.56, "details": {"mid": 330.90, "upper": 345.31, "lower": 316.49}}
+{"ts": 1689811200, "iso": "2023-07-20T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 45.38, "details": {"rsi": 62.71, "prev_rsi": 72.02}}
+{"ts": 1690761600, "iso": "2023-07-31T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "BUY", "price": 131.47, "details": {"sma20": 121.89, "sma50": 121.70}}
+{"ts": 1690848000, "iso": "2023-08-01T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 130.31, "details": {"mid": 122.47, "upper": 132.24, "lower": 112.70}}
+{"ts": 1691452800, "iso": "2023-08-08T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "BUY", "price": 177.03, "details": {"rsi": 32.00, "prev_rsi": 29.57}}
+{"ts": 1691452800, "iso": "2023-08-08T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 139.94, "details": {"mid": 132.61, "upper": 140.71, "lower": 124.51}}
+{"ts": 1691625600, "iso": "2023-08-10T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 175.23, "details": {"mid": 187.12, "upper": 199.68, "lower": 174.57}}
+{"ts": 1691712000, "iso": "2023-08-11T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "BUY", "price": 175.28, "details": {"rsi": 30.02, "prev_rsi": 29.84}}
+{"ts": 1691971200, "iso": "2023-08-14T00:00:00Z", "symbol": "MSFT", "strategy": "MA", "side": "SELL", "price": 315.35, "details": {"sma20": 326.44, "sma50": 326.86}}
+{"ts": 1691971200, "iso": "2023-08-14T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 43.62, "details": {"mid": 44.82, "upper": 48.09, "lower": 41.55}}
+{"ts": 1692144000, "iso": "2023-08-16T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "SELL", "price": 174.08, "details": {"sma20": 184.11, "sma50": 184.43}}
+{"ts": 1692576000, "iso": "2023-08-21T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "BUY", "price": 173.36, "details": {"rsi": 33.32, "prev_rsi": 29.08}}
+{"ts": 1693353600, "iso": "2023-08-30T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 49.11, "details": {"mid": 44.90, "upper": 49.16, "lower": 40.63}}
+{"ts": 1693526400, "iso": "2023-09-01T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 134.38, "details": {"mid": 129.85, "upper": 134.84, "lower": 124.87}}
+{"ts": 1693872000, "iso": "2023-09-05T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 187.03, "details": {"mid": 177.62, "upper": 187.09, "lower": 168.15}}
+{"ts": 1693958400, "iso": "2023-09-06T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 324.63, "details": {"mid": 316.00, "upper": 325.07, "lower": 306.93}}
+{"ts": 1694476800, "iso": "2023-09-12T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 141.23, "details": {"mid": 136.09, "upper": 141.60, "lower": 130.57}}
+{"ts": 1694476800, "iso": "2023-09-12T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 323.55, "details": {"mid": 318.26, "upper": 329.76, "lower": 306.76}}
+{"ts": 1694736000, "iso": "2023-09-15T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 140.39, "details": {"mid": 137.25, "upper": 144.83, "lower": 129.68}}
+{"ts": 1695340800, "iso": "2023-09-22T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 129.12, "details": {"mid": 137.34, "upper": 145.86, "lower": 128.82}}
+{"ts": 1695340800, "iso": "2023-09-22T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 41.49, "details": {"mid": 45.54, "upper": 50.38, "lower": 40.70}}
+{"ts": 1695600000, "iso": "2023-09-25T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 309.67, "details": {"mid": 320.62, "upper": 332.63, "lower": 308.60}}
+{"ts": 1695772800, "iso": "2023-09-27T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 125.98, "details": {"mid": 136.44, "upper": 147.41, "lower": 125.47}}
+{"ts": 1695772800, "iso": "2023-09-27T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 129.31, "details": {"mid": 133.48, "upper": 139.20, "lower": 127.75}}
+{"ts": 1695772800, "iso": "2023-09-27T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 305.04, "details": {"mid": 319.29, "upper": 334.57, "lower": 304.01}}
+{"ts": 1695772800, "iso": "2023-09-27T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "SELL", "price": 42.34, "details": {"sma20": 44.79, "sma50": 44.92}}
+{"ts": 1696291200, "iso": "2023-10-03T00:00:00Z", "symbol": "AMZN", "strategy": "MA", "side": "SELL", "price": 124.72, "details": {"sma20": 134.38, "sma50": 134.62}}
+{"ts": 1698192000, "iso": "2023-10-25T00:00:00Z", "symbol": "MSFT", "strategy": "MA", "side": "BUY", "price": 332.23, "details": {"sma20": 318.56, "sma50": 317.95}}
+{"ts": 1698364800, "iso": "2023-10-27T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 165.85, "details": {"mid": 172.61, "upper": 179.88, "lower": 165.35}}
+{"ts": 1698364800, "iso": "2023-10-27T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 127.74, "details": {"mid": 127.82, "upper": 134.36, "lower": 121.27}}
+{"ts": 1698364800, "iso": "2023-10-27T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 40.38, "details": {"mid": 43.77, "upper": 47.70, "lower": 39.84}}
+{"ts": 1698624000, "iso": "2023-10-30T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 123.29, "details": {"mid": 133.41, "upper": 144.99, "lower": 121.84}}
+{"ts": 1698796800, "iso": "2023-11-01T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "SELL", "price": 125.26, "details": {"sma20": 132.56, "sma50": 132.62}}
+{"ts": 1698883200, "iso": "2023-11-02T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 138.07, "details": {"mid": 129.50, "upper": 138.25, "lower": 120.76}}
+{"ts": 1699488000, "iso": "2023-11-09T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 351.76, "details": {"mid": 331.69, "upper": 355.64, "lower": 307.74}}
+{"ts": 1699833600, "iso": "2023-11-13T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 182.44, "details": {"mid": 173.58, "upper": 184.29, "lower": 162.88}}
+{"ts": 1699833600, "iso": "2023-11-13T00:00:00Z", "symbol": "AMZN", "strategy": "MA", "side": "BUY", "price": 142.59, "details": {"sma20": 133.39, "sma50": 133.16}}
+{"ts": 1699833600, "iso": "2023-11-13T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 357.60, "details": {"mid": 335.40, "upper": 363.31, "lower": 307.48}}
+{"ts": 1699833600, "iso": "2023-11-13T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 48.48, "details": {"mid": 43.56, "upper": 48.62, "lower": 38.51}}
+{"ts": 1699920000, "iso": "2023-11-14T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "BUY", "price": 185.04, "details": {"sma20": 174.10, "sma50": 173.86}}
+{"ts": 1700006400, "iso": "2023-11-15T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "BUY", "price": 48.74, "details": {"sma20": 44.18, "sma50": 44.15}}
+{"ts": 1700006400, "iso": "2023-11-15T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 48.74, "details": {"rsi": 66.21, "prev_rsi": 70.75}}
+{"ts": 1700179200, "iso": "2023-11-17T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 361.42, "details": {"rsi": 67.61, "prev_rsi": 75.75}}
+{"ts": 1700524800, "iso": "2023-11-21T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 364.57, "details": {"rsi": 66.53, "prev_rsi": 71.57}}
+{"ts": 1700524800, "iso": "2023-11-21T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 49.80, "details": {"rsi": 67.09, "prev_rsi": 70.04}}
+{"ts": 1700784000, "iso": "2023-11-24T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 187.54, "details": {"rsi": 67.19, "prev_rsi": 71.61}}
+{"ts": 1701216000, "iso": "2023-11-29T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "BUY", "price": 133.72, "details": {"sma20": 132.17, "sma50": 132.11}}
+{"ts": 1701216000, "iso": "2023-11-29T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 370.22, "details": {"rsi": 66.56, "prev_rsi": 71.53}}
+{"ts": 1702252800, "iso": "2023-12-11T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 190.71, "details": {"rsi": 62.18, "prev_rsi": 70.11}}
+{"ts": 1702252800, "iso": "2023-12-11T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 190.71, "details": {"mid": 188.17, "upper": 192.90, "lower": 183.43}}
+{"ts": 1702598400, "iso": "2023-12-15T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 195.04, "details": {"mid": 190.06, "upper": 195.75, "lower": 184.37}}
+{"ts": 1702598400, "iso": "2023-12-15T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 362.28, "details": {"mid": 365.55, "upper": 373.69, "lower": 357.41}}
+{"ts": 1703030400, "iso": "2023-12-20T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 152.12, "details": {"mid": 147.89, "upper": 153.05, "lower": 142.72}}
+{"ts": 1703548800, "iso": "2023-12-26T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 140.19, "details": {"mid": 133.53, "upper": 140.61, "lower": 126.44}}
+{"ts": 1704672000, "iso": "2024-01-08T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "BUY", "price": 183.19, "details": {"rsi": 41.37, "prev_rsi": 28.84}}
+{"ts": 1704672000, "iso": "2024-01-08T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 183.19, "details": {"mid": 189.74, "upper": 200.09, "lower": 179.40}}
+{"ts": 1705449600, "iso": "2024-01-17T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "SELL", "price": 180.34, "details": {"sma20": 186.38, "sma50": 186.87}}
+{"ts": 1705449600, "iso": "2024-01-17T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 380.59, "details": {"rsi": 69.16, "prev_rsi": 70.66}}
+{"ts": 1705449600, "iso": "2024-01-17T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 380.59, "details": {"mid": 367.82, "upper": 381.00, "lower": 354.64}}
+{"ts": 1705449600, "iso": "2024-01-17T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 55.89, "details": {"mid": 50.75, "upper": 56.43, "lower": 45.07}}
+{"ts": 1705881600, "iso": "2024-01-22T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 144.61, "details": {"mid": 139.65, "upper": 144.84, "lower": 134.45}}
+{"ts": 1705881600, "iso": "2024-01-22T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 387.47, "details": {"mid": 371.36, "upper": 389.88, "lower": 352.85}}
+{"ts": 1705881600, "iso": "2024-01-22T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 59.48, "details": {"mid": 52.17, "upper": 59.90, "lower": 44.43}}
+{"ts": 1706486400, "iso": "2024-01-29T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 152.06, "details": {"mid": 142.09, "upper": 152.11, "lower": 132.06}}
+{"ts": 1706572800, "iso": "2024-01-30T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "SELL", "price": 159.00, "details": {"rsi": 63.09, "prev_rsi": 70.41}}
+{"ts": 1706659200, "iso": "2024-01-31T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 138.78, "details": {"rsi": 43.62, "prev_rsi": 70.24}}
+{"ts": 1706659200, "iso": "2024-01-31T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 388.52, "details": {"rsi": 58.85, "prev_rsi": 76.53}}
+{"ts": 1707177600, "iso": "2024-02-06T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "SELL", "price": 169.15, "details": {"rsi": 68.31, "prev_rsi": 70.69}}
+{"ts": 1707177600, "iso": "2024-02-06T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 169.15, "details": {"mid": 157.96, "upper": 169.59, "lower": 146.33}}
+{"ts": 1707177600, "iso": "2024-02-06T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 68.03, "details": {"mid": 59.98, "upper": 68.83, "lower": 51.13}}
+{"ts": 1707696000, "iso": "2024-02-12T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "SELL", "price": 172.34, "details": {"rsi": 67.90, "prev_rsi": 72.43}}
+{"ts": 1707696000, "iso": "2024-02-12T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 405.80, "details": {"rsi": 64.71, "prev_rsi": 71.34}}
+{"ts": 1707696000, "iso": "2024-02-12T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 405.80, "details": {"mid": 395.04, "upper": 411.22, "lower": 378.86}}
+{"ts": 1708387200, "iso": "2024-02-20T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 69.25, "details": {"rsi": 63.33, "prev_rsi": 77.33}}
+{"ts": 1708646400, "iso": "2024-02-23T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 78.59, "details": {"mid": 69.01, "upper": 79.15, "lower": 58.88}}
+{"ts": 1709078400, "iso": "2024-02-28T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 77.44, "details": {"rsi": 69.66, "prev_rsi": 73.00}}
+{"ts": 1709164800, "iso": "2024-02-29T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 137.15, "details": {"mid": 141.49, "upper": 147.95, "lower": 135.03}}
+{"ts": 1709251200, "iso": "2024-03-01T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "SELL", "price": 135.85, "details": {"sma20": 141.29, "sma50": 141.32}}
+{"ts": 1709510400, "iso": "2024-03-04T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 177.58, "details": {"mid": 172.24, "upper": 178.58, "lower": 165.89}}
+{"ts": 1709596800, "iso": "2024-03-05T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 131.42, "details": {"mid": 140.30, "upper": 149.22, "lower": 131.38}}
+{"ts": 1709596800, "iso": "2024-03-05T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 85.72, "details": {"mid": 75.08, "upper": 85.82, "lower": 64.34}}
+{"ts": 1709856000, "iso": "2024-03-08T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 168.76, "details": {"mid": 178.01, "upper": 189.57, "lower": 166.46}}
+{"ts": 1709856000, "iso": "2024-03-08T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 87.28, "details": {"rsi": 69.80, "prev_rsi": 83.91}}
+{"ts": 1709856000, "iso": "2024-03-08T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 87.28, "details": {"mid": 78.12, "upper": 91.62, "lower": 64.62}}
+{"ts": 1710115200, "iso": "2024-03-11T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "BUY", "price": 170.76, "details": {"rsi": 34.11, "prev_rsi": 27.98}}
+{"ts": 1710288000, "iso": "2024-03-13T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 90.63, "details": {"rsi": 69.65, "prev_rsi": 71.90}}
+{"ts": 1710460800, "iso": "2024-03-15T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 407.68, "details": {"mid": 401.13, "upper": 412.90, "lower": 389.35}}
+{"ts": 1710806400, "iso": "2024-03-19T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 145.64, "details": {"mid": 137.75, "upper": 146.65, "lower": 128.85}}
+{"ts": 1711065600, "iso": "2024-03-22T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 419.74, "details": {"mid": 405.58, "upper": 421.67, "lower": 389.49}}
+{"ts": 1711411200, "iso": "2024-03-26T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 92.30, "details": {"rsi": 65.39, "prev_rsi": 71.98}}
+{"ts": 1712016000, "iso": "2024-04-02T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "BUY", "price": 153.10, "details": {"sma20": 143.06, "sma50": 142.77}}
+{"ts": 1712016000, "iso": "2024-04-02T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 153.10, "details": {"rsi": 68.32, "prev_rsi": 70.93}}
+{"ts": 1712534400, "iso": "2024-04-08T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 185.19, "details": {"mid": 178.76, "upper": 185.36, "lower": 172.16}}
+{"ts": 1712880000, "iso": "2024-04-12T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "SELL", "price": 186.13, "details": {"rsi": 63.35, "prev_rsi": 72.08}}
+{"ts": 1712880000, "iso": "2024-04-12T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 186.13, "details": {"mid": 180.97, "upper": 188.94, "lower": 172.99}}
+{"ts": 1713225600, "iso": "2024-04-16T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 405.88, "details": {"mid": 413.80, "upper": 421.75, "lower": 405.85}}
+{"ts": 1713744000, "iso": "2024-04-22T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 177.23, "details": {"mid": 181.93, "upper": 188.84, "lower": 175.03}}
+{"ts": 1713744000, "iso": "2024-04-22T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 79.29, "details": {"mid": 87.10, "upper": 95.36, "lower": 78.85}}
+{"ts": 1713830400, "iso": "2024-04-23T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 399.02, "details": {"mid": 408.72, "upper": 425.17, "lower": 392.27}}
+{"ts": 1714348800, "iso": "2024-04-29T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 164.58, "details": {"rsi": 63.65, "prev_rsi": 73.70}}
+{"ts": 1714348800, "iso": "2024-04-29T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 164.58, "details": {"mid": 155.51, "upper": 164.62, "lower": 146.41}}
+{"ts": 1714348800, "iso": "2024-04-29T00:00:00Z", "symbol": "MSFT", "strategy": "MA", "side": "SELL", "price": 393.81, "details": {"sma20": 405.21, "sma50": 405.42}}
+{"ts": 1714435200, "iso": "2024-04-30T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "SELL", "price": 86.16, "details": {"sma20": 85.04, "sma50": 85.42}}
+{"ts": 1714521600, "iso": "2024-05-01T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 386.65, "details": {"mid": 402.39, "upper": 424.39, "lower": 380.39}}
+{"ts": 1715040000, "iso": "2024-05-07T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 180.30, "details": {"mid": 169.82, "upper": 180.41, "lower": 159.23}}
+{"ts": 1715126400, "iso": "2024-05-08T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "BUY", "price": 180.63, "details": {"sma20": 170.56, "sma50": 170.41}}
+{"ts": 1715817600, "iso": "2024-05-16T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 412.90, "details": {"mid": 398.92, "upper": 415.96, "lower": 381.89}}
+{"ts": 1716163200, "iso": "2024-05-20T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "BUY", "price": 94.51, "details": {"sma20": 88.45, "sma50": 88.14}}
+{"ts": 1716336000, "iso": "2024-05-22T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 188.95, "details": {"rsi": 69.84, "prev_rsi": 74.13}}
+{"ts": 1716336000, "iso": "2024-05-22T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 174.72, "details": {"rsi": 68.17, "prev_rsi": 72.14}}
+{"ts": 1716940800, "iso": "2024-05-29T00:00:00Z", "symbol": "MSFT", "strategy": "MA", "side": "BUY", "price": 420.92, "details": {"sma20": 409.41, "sma50": 408.19}}
+{"ts": 1717027200, "iso": "2024-05-30T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 110.19, "details": {"mid": 95.93, "upper": 112.91, "lower": 78.96}}
+{"ts": 1717113600, "iso": "2024-05-31T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 109.32, "details": {"rsi": 68.77, "prev_rsi": 70.48}}
+{"ts": 1717372800, "iso": "2024-06-03T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 178.34, "details": {"mid": 184.01, "upper": 191.27, "lower": 176.76}}
+{"ts": 1717632000, "iso": "2024-06-06T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 192.50, "details": {"rsi": 67.67, "prev_rsi": 72.27}}
+{"ts": 1717977600, "iso": "2024-06-10T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 191.15, "details": {"rsi": 60.31, "prev_rsi": 71.11}}
+{"ts": 1718064000, "iso": "2024-06-11T00:00:00Z", "symbol": "AMZN", "strategy": "MA", "side": "SELL", "price": 187.23, "details": {"sma20": 182.77, "sma50": 182.79}}
+{"ts": 1718323200, "iso": "2024-06-14T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 210.32, "details": {"mid": 194.03, "upper": 210.38, "lower": 177.68}}
+{"ts": 1718323200, "iso": "2024-06-14T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 434.07, "details": {"mid": 418.76, "upper": 435.15, "lower": 402.37}}
+{"ts": 1718668800, "iso": "2024-06-18T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 212.11, "details": {"mid": 196.51, "upper": 215.98, "lower": 177.03}}
+{"ts": 1718668800, "iso": "2024-06-18T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 437.76, "details": {"rsi": 69.86, "prev_rsi": 72.81}}
+{"ts": 1718668800, "iso": "2024-06-18T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 437.76, "details": {"mid": 421.17, "upper": 441.08, "lower": 401.26}}
+{"ts": 1718841600, "iso": "2024-06-20T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 207.54, "details": {"rsi": 65.27, "prev_rsi": 73.63}}
+{"ts": 1718928000, "iso": "2024-06-21T00:00:00Z", "symbol": "AMZN", "strategy": "MA", "side": "BUY", "price": 189.08, "details": {"sma20": 183.04, "sma50": 183.01}}
+{"ts": 1718928000, "iso": "2024-06-21T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 126.22, "details": {"rsi": 63.99, "prev_rsi": 71.40}}
+{"ts": 1719187200, "iso": "2024-06-24T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 177.73, "details": {"mid": 174.16, "upper": 178.12, "lower": 170.20}}
+{"ts": 1719187200, "iso": "2024-06-24T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 439.07, "details": {"rsi": 68.31, "prev_rsi": 71.56}}
+{"ts": 1719532800, "iso": "2024-06-28T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "SELL", "price": 193.25, "details": {"rsi": 60.85, "prev_rsi": 70.18}}
+{"ts": 1719532800, "iso": "2024-06-28T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 193.25, "details": {"mid": 185.60, "upper": 195.66, "lower": 175.55}}
+{"ts": 1719532800, "iso": "2024-06-28T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 180.64, "details": {"rsi": 61.50, "prev_rsi": 70.53}}
+{"ts": 1719532800, "iso": "2024-06-28T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 180.64, "details": {"mid": 175.99, "upper": 183.34, "lower": 168.64}}
+{"ts": 1719532800, "iso": "2024-06-28T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 438.36, "details": {"rsi": 62.36, "prev_rsi": 71.83}}
+{"ts": 1719964800, "iso": "2024-07-03T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 197.59, "details": {"mid": 188.64, "upper": 199.87, "lower": 177.40}}
+{"ts": 1720396800, "iso": "2024-07-08T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 187.46, "details": {"rsi": 68.55, "prev_rsi": 72.87}}
+{"ts": 1720396800, "iso": "2024-07-08T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 187.46, "details": {"mid": 179.12, "upper": 188.79, "lower": 169.44}}
+{"ts": 1720483200, "iso": "2024-07-09T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 450.71, "details": {"rsi": 64.20, "prev_rsi": 73.64}}
+{"ts": 1720656000, "iso": "2024-07-11T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 225.25, "details": {"rsi": 68.60, "prev_rsi": 78.77}}
+{"ts": 1720656000, "iso": "2024-07-11T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 225.25, "details": {"mid": 215.04, "upper": 229.97, "lower": 200.11}}
+{"ts": 1720656000, "iso": "2024-07-11T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 184.03, "details": {"rsi": 57.38, "prev_rsi": 71.18}}
+{"ts": 1721174400, "iso": "2024-07-17T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 226.55, "details": {"rsi": 63.60, "prev_rsi": 73.74}}
+{"ts": 1721606400, "iso": "2024-07-22T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 434.43, "details": {"mid": 444.42, "upper": 460.88, "lower": 427.96}}
+{"ts": 1721952000, "iso": "2024-07-26T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 417.10, "details": {"mid": 440.20, "upper": 466.66, "lower": 413.74}}
+{"ts": 1721952000, "iso": "2024-07-26T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 112.75, "details": {"mid": 123.32, "upper": 135.23, "lower": 111.42}}
+{"ts": 1722211200, "iso": "2024-07-29T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 168.12, "details": {"mid": 180.06, "upper": 194.42, "lower": 165.69}}
+{"ts": 1722384000, "iso": "2024-07-31T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 116.70, "details": {"mid": 121.42, "upper": 137.03, "lower": 105.81}}
+{"ts": 1722556800, "iso": "2024-08-02T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "SELL", "price": 106.97, "details": {"sma20": 119.54, "sma50": 120.06}}
+{"ts": 1722816000, "iso": "2024-08-05T00:00:00Z", "symbol": "AMZN", "strategy": "MA", "side": "SELL", "price": 161.02, "details": {"sma20": 185.31, "sma50": 186.35}}
+{"ts": 1722816000, "iso": "2024-08-05T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "SELL", "price": 157.93, "details": {"sma20": 175.34, "sma50": 176.34}}
+{"ts": 1722816000, "iso": "2024-08-05T00:00:00Z", "symbol": "MSFT", "strategy": "MA", "side": "SELL", "price": 387.56, "details": {"sma20": 427.01, "sma50": 429.45}}
+{"ts": 1722902400, "iso": "2024-08-06T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 156.98, "details": {"mid": 173.81, "upper": 191.75, "lower": 155.88}}
+{"ts": 1722902400, "iso": "2024-08-06T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 391.93, "details": {"mid": 424.08, "upper": 461.22, "lower": 386.93}}
+{"ts": 1722988800, "iso": "2024-08-07T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 207.68, "details": {"mid": 219.31, "upper": 234.04, "lower": 204.57}}
+{"ts": 1722988800, "iso": "2024-08-07T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 162.77, "details": {"mid": 181.59, "upper": 201.92, "lower": 161.26}}
+{"ts": 1723075200, "iso": "2024-08-08T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "BUY", "price": 165.80, "details": {"rsi": 33.59, "prev_rsi": 28.92}}
+{"ts": 1723075200, "iso": "2024-08-08T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "BUY", "price": 160.69, "details": {"rsi": 34.68, "prev_rsi": 28.32}}
+{"ts": 1723075200, "iso": "2024-08-08T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "BUY", "price": 394.95, "details": {"rsi": 32.84, "prev_rsi": 28.60}}
+{"ts": 1724112000, "iso": "2024-08-20T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "SELL", "price": 224.46, "details": {"sma20": 216.41, "sma50": 216.65}}
+{"ts": 1724112000, "iso": "2024-08-20T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 126.90, "details": {"mid": 112.17, "upper": 129.38, "lower": 94.97}}
+{"ts": 1724716800, "iso": "2024-08-27T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "BUY", "price": 225.97, "details": {"sma20": 218.55, "sma50": 218.52}}
+{"ts": 1725494400, "iso": "2024-09-05T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 155.94, "details": {"mid": 161.44, "upper": 167.41, "lower": 155.47}}
+{"ts": 1725580800, "iso": "2024-09-06T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "BUY", "price": 102.55, "details": {"sma20": 118.47, "sma50": 118.28}}
+{"ts": 1725840000, "iso": "2024-09-09T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 398.64, "details": {"mid": 406.78, "upper": 418.77, "lower": 394.79}}
+{"ts": 1726012800, "iso": "2024-09-11T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "BUY", "price": 150.11, "details": {"rsi": 33.12, "prev_rsi": 27.07}}
+{"ts": 1726012800, "iso": "2024-09-11T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 150.11, "details": {"mid": 158.86, "upper": 170.59, "lower": 147.12}}
+{"ts": 1726444800, "iso": "2024-09-16T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 184.89, "details": {"mid": 177.86, "upper": 187.31, "lower": 168.40}}
+{"ts": 1726531200, "iso": "2024-09-17T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 214.83, "details": {"mid": 221.66, "upper": 229.01, "lower": 214.31}}
+{"ts": 1726704000, "iso": "2024-09-19T00:00:00Z", "symbol": "AMZN", "strategy": "MA", "side": "BUY", "price": 189.87, "details": {"sma20": 179.15, "sma50": 178.93}}
+{"ts": 1726704000, "iso": "2024-09-19T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "SELL", "price": 117.55, "details": {"sma20": 116.08, "sma50": 116.10}}
+{"ts": 1727136000, "iso": "2024-09-24T00:00:00Z", "symbol": "MSFT", "strategy": "MA", "side": "BUY", "price": 421.68, "details": {"sma20": 413.54, "sma50": 413.08}}
+{"ts": 1727740800, "iso": "2024-10-01T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 224.16, "details": {"mid": 221.90, "upper": 230.22, "lower": 213.59}}
+{"ts": 1727827200, "iso": "2024-10-02T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "BUY", "price": 118.53, "details": {"sma20": 115.82, "sma50": 115.39}}
+{"ts": 1728345600, "iso": "2024-10-08T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "BUY", "price": 163.23, "details": {"sma20": 160.75, "sma50": 160.70}}
+{"ts": 1728345600, "iso": "2024-10-08T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 407.47, "details": {"mid": 419.11, "upper": 434.67, "lower": 403.54}}
+{"ts": 1728604800, "iso": "2024-10-11T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 134.44, "details": {"mid": 122.35, "upper": 135.47, "lower": 109.24}}
+{"ts": 1728950400, "iso": "2024-10-15T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 131.25, "details": {"rsi": 59.20, "prev_rsi": 70.45}}
+{"ts": 1729036800, "iso": "2024-10-16T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 229.68, "details": {"mid": 226.01, "upper": 231.46, "lower": 220.57}}
+{"ts": 1729555200, "iso": "2024-10-22T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 233.73, "details": {"mid": 227.43, "upper": 235.13, "lower": 219.73}}
+{"ts": 1729555200, "iso": "2024-10-22T00:00:00Z", "symbol": "MSFT", "strategy": "MA", "side": "SELL", "price": 420.05, "details": {"sma20": 412.73, "sma50": 412.75}}
+{"ts": 1729555200, "iso": "2024-10-22T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 143.21, "details": {"rsi": 69.93, "prev_rsi": 70.15}}
+{"ts": 1730246400, "iso": "2024-10-30T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 424.98, "details": {"mid": 413.17, "upper": 425.12, "lower": 401.22}}
+{"ts": 1730332800, "iso": "2024-10-31T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 186.40, "details": {"mid": 187.27, "upper": 192.46, "lower": 182.07}}
+{"ts": 1730332800, "iso": "2024-10-31T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 169.92, "details": {"rsi": 62.00, "prev_rsi": 71.13}}
+{"ts": 1730332800, "iso": "2024-10-31T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 169.92, "details": {"mid": 164.12, "upper": 170.38, "lower": 157.86}}
+{"ts": 1730419200, "iso": "2024-11-01T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 403.21, "details": {"mid": 412.39, "upper": 426.25, "lower": 398.53}}
+{"ts": 1730764800, "iso": "2024-11-05T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 221.43, "details": {"mid": 228.25, "upper": 236.33, "lower": 220.18}}
+{"ts": 1731024000, "iso": "2024-11-08T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "SELL", "price": 208.18, "details": {"rsi": 68.83, "prev_rsi": 71.94}}
+{"ts": 1731024000, "iso": "2024-11-08T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 177.11, "details": {"rsi": 66.78, "prev_rsi": 72.40}}
+{"ts": 1731024000, "iso": "2024-11-08T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 177.11, "details": {"mid": 167.31, "upper": 177.87, "lower": 156.75}}
+{"ts": 1731024000, "iso": "2024-11-08T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 147.23, "details": {"mid": 139.45, "upper": 148.31, "lower": 130.59}}
+{"ts": 1731283200, "iso": "2024-11-11T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 206.84, "details": {"mid": 193.63, "upper": 209.90, "lower": 177.35}}
+{"ts": 1731456000, "iso": "2024-11-13T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 177.63, "details": {"rsi": 63.94, "prev_rsi": 70.27}}
+{"ts": 1731542400, "iso": "2024-11-14T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "SELL", "price": 211.48, "details": {"rsi": 67.69, "prev_rsi": 72.14}}
+{"ts": 1731974400, "iso": "2024-11-19T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "SELL", "price": 226.46, "details": {"sma20": 225.27, "sma50": 225.33}}
+{"ts": 1733184000, "iso": "2024-12-03T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "BUY", "price": 240.72, "details": {"sma20": 227.81, "sma50": 227.45}}
+{"ts": 1733184000, "iso": "2024-12-03T00:00:00Z", "symbol": "MSFT", "strategy": "MA", "side": "BUY", "price": 424.52, "details": {"sma20": 414.09, "sma50": 413.71}}
+{"ts": 1733356800, "iso": "2024-12-05T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 241.11, "details": {"mid": 229.81, "upper": 242.31, "lower": 217.31}}
+{"ts": 1733788800, "iso": "2024-12-10T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 225.04, "details": {"mid": 210.29, "upper": 228.11, "lower": 192.46}}
+{"ts": 1733788800, "iso": "2024-12-10T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 436.47, "details": {"mid": 419.97, "upper": 440.98, "lower": 398.96}}
+{"ts": 1733961600, "iso": "2024-12-12T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 190.84, "details": {"rsi": 69.63, "prev_rsi": 75.37}}
+{"ts": 1734048000, "iso": "2024-12-13T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "SELL", "price": 227.46, "details": {"rsi": 68.73, "prev_rsi": 71.28}}
+{"ts": 1734048000, "iso": "2024-12-13T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 188.71, "details": {"mid": 174.40, "upper": 191.10, "lower": 157.71}}
+{"ts": 1734393600, "iso": "2024-12-17T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "SELL", "price": 231.15, "details": {"rsi": 69.57, "prev_rsi": 72.57}}
+{"ts": 1734393600, "iso": "2024-12-17T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 194.28, "details": {"rsi": 69.15, "prev_rsi": 71.08}}
+{"ts": 1734393600, "iso": "2024-12-17T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 194.28, "details": {"mid": 176.63, "upper": 197.24, "lower": 156.01}}
+{"ts": 1734393600, "iso": "2024-12-17T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "SELL", "price": 130.05, "details": {"sma20": 138.97, "sma50": 139.37}}
+{"ts": 1734480000, "iso": "2024-12-18T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 246.08, "details": {"rsi": 64.98, "prev_rsi": 80.92}}
+{"ts": 1734480000, "iso": "2024-12-18T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 430.62, "details": {"rsi": 51.93, "prev_rsi": 71.08}}
+{"ts": 1735257600, "iso": "2024-12-27T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 253.56, "details": {"rsi": 67.63, "prev_rsi": 76.45}}
+{"ts": 1735862400, "iso": "2025-01-03T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 416.80, "details": {"mid": 431.71, "upper": 451.60, "lower": 411.81}}
+{"ts": 1736208000, "iso": "2025-01-07T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 139.77, "details": {"mid": 136.76, "upper": 146.27, "lower": 127.25}}
+{"ts": 1736812800, "iso": "2025-01-14T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 231.42, "details": {"mid": 245.89, "upper": 260.47, "lower": 231.32}}
+{"ts": 1737072000, "iso": "2025-01-17T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 228.15, "details": {"mid": 243.09, "upper": 261.28, "lower": 224.90}}
+{"ts": 1737072000, "iso": "2025-01-17T00:00:00Z", "symbol": "MSFT", "strategy": "MA", "side": "SELL", "price": 422.39, "details": {"sma20": 420.83, "sma50": 421.88}}
+{"ts": 1737504000, "iso": "2025-01-22T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "BUY", "price": 222.05, "details": {"rsi": 31.62, "prev_rsi": 29.70}}
+{"ts": 1737504000, "iso": "2025-01-22T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 222.05, "details": {"mid": 240.54, "upper": 262.59, "lower": 218.49}}
+{"ts": 1737676800, "iso": "2025-01-24T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 234.85, "details": {"mid": 224.90, "upper": 235.91, "lower": 213.88}}
+{"ts": 1737676800, "iso": "2025-01-24T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 437.18, "details": {"mid": 421.78, "upper": 440.17, "lower": 403.38}}
+{"ts": 1737936000, "iso": "2025-01-27T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "SELL", "price": 228.03, "details": {"sma20": 235.99, "sma50": 237.35}}
+{"ts": 1738022400, "iso": "2025-01-28T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 128.65, "details": {"mid": 137.38, "upper": 151.10, "lower": 123.67}}
+{"ts": 1738540800, "iso": "2025-02-03T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 200.06, "details": {"mid": 194.78, "upper": 202.20, "lower": 187.36}}
+{"ts": 1738713600, "iso": "2025-02-05T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 190.21, "details": {"mid": 195.23, "upper": 203.98, "lower": 186.49}}
+{"ts": 1739145600, "iso": "2025-02-10T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 185.38, "details": {"mid": 194.33, "upper": 205.12, "lower": 183.55}}
+{"ts": 1739836800, "iso": "2025-02-18T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 242.79, "details": {"mid": 231.02, "upper": 244.65, "lower": 217.39}}
+{"ts": 1740096000, "iso": "2025-02-21T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "SELL", "price": 178.61, "details": {"sma20": 190.06, "sma50": 190.89}}
+{"ts": 1740528000, "iso": "2025-02-26T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 214.35, "details": {"mid": 228.98, "upper": 246.53, "lower": 211.42}}
+{"ts": 1740700800, "iso": "2025-02-28T00:00:00Z", "symbol": "AMZN", "strategy": "MA", "side": "SELL", "price": 212.28, "details": {"sma20": 226.44, "sma50": 226.60}}
+{"ts": 1740700800, "iso": "2025-02-28T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "BUY", "price": 212.28, "details": {"rsi": 35.66, "prev_rsi": 29.77}}
+{"ts": 1740700800, "iso": "2025-02-28T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "BUY", "price": 169.29, "details": {"rsi": 30.79, "prev_rsi": 27.48}}
+{"ts": 1740700800, "iso": "2025-02-28T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 391.63, "details": {"mid": 402.39, "upper": 414.84, "lower": 389.95}}
+{"ts": 1741046400, "iso": "2025-03-04T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "BUY", "price": 169.92, "details": {"rsi": 35.15, "prev_rsi": 28.24}}
+{"ts": 1741046400, "iso": "2025-03-04T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 115.69, "details": {"mid": 129.17, "upper": 144.38, "lower": 113.96}}
+{"ts": 1741132800, "iso": "2025-03-05T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "BUY", "price": 208.36, "details": {"rsi": 36.31, "prev_rsi": 29.26}}
+{"ts": 1741132800, "iso": "2025-03-05T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 395.60, "details": {"mid": 399.54, "upper": 415.86, "lower": 383.23}}
+{"ts": 1741219200, "iso": "2025-03-06T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "BUY", "price": 233.71, "details": {"sma20": 237.51, "sma50": 237.27}}
+{"ts": 1741305600, "iso": "2025-03-07T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 112.40, "details": {"mid": 127.59, "upper": 146.32, "lower": 108.87}}
+{"ts": 1741651200, "iso": "2025-03-11T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "BUY", "price": 196.59, "details": {"rsi": 30.11, "prev_rsi": 26.98}}
+{"ts": 1741651200, "iso": "2025-03-11T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 375.31, "details": {"mid": 394.76, "upper": 415.03, "lower": 374.49}}
+{"ts": 1741910400, "iso": "2025-03-14T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "BUY", "price": 212.02, "details": {"rsi": 31.21, "prev_rsi": 25.85}}
+{"ts": 1741910400, "iso": "2025-03-14T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 212.02, "details": {"mid": 233.96, "upper": 256.55, "lower": 211.37}}
+{"ts": 1742169600, "iso": "2025-03-17T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "SELL", "price": 212.53, "details": {"sma20": 232.44, "sma50": 232.47}}
+{"ts": 1743465600, "iso": "2025-04-01T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 156.33, "details": {"mid": 163.78, "upper": 174.23, "lower": 153.34}}
+{"ts": 1743984000, "iso": "2025-04-07T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "BUY", "price": 175.26, "details": {"rsi": 32.04, "prev_rsi": 27.19}}
+{"ts": 1743984000, "iso": "2025-04-07T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "BUY", "price": 97.39, "details": {"rsi": 33.19, "prev_rsi": 28.46}}
+{"ts": 1743984000, "iso": "2025-04-07T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 97.39, "details": {"mid": 112.22, "upper": 127.12, "lower": 97.33}}
+{"ts": 1744070400, "iso": "2025-04-08T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 144.02, "details": {"mid": 158.62, "upper": 173.52, "lower": 143.72}}
+{"ts": 1744156800, "iso": "2025-04-09T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "BUY", "price": 197.48, "details": {"rsi": 41.87, "prev_rsi": 20.06}}
+{"ts": 1744156800, "iso": "2025-04-09T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 197.48, "details": {"mid": 209.49, "upper": 238.28, "lower": 180.70}}
+{"ts": 1744156800, "iso": "2025-04-09T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "BUY", "price": 191.10, "details": {"rsi": 47.73, "prev_rsi": 29.74}}
+{"ts": 1744156800, "iso": "2025-04-09T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 191.10, "details": {"mid": 191.81, "upper": 211.60, "lower": 172.01}}
+{"ts": 1744156800, "iso": "2025-04-09T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "BUY", "price": 157.97, "details": {"rsi": 47.39, "prev_rsi": 28.51}}
+{"ts": 1744156800, "iso": "2025-04-09T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "BUY", "price": 385.22, "details": {"rsi": 53.72, "prev_rsi": 27.65}}
+{"ts": 1744156800, "iso": "2025-04-09T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 385.22, "details": {"mid": 376.28, "upper": 399.21, "lower": 353.35}}
+{"ts": 1746489600, "iso": "2025-05-06T00:00:00Z", "symbol": "MSFT", "strategy": "MA", "side": "BUY", "price": 427.46, "details": {"sma20": 385.61, "sma50": 382.77}}
+{"ts": 1746489600, "iso": "2025-05-06T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 427.46, "details": {"mid": 385.61, "upper": 432.46, "lower": 338.77}}
+{"ts": 1747180800, "iso": "2025-05-14T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 210.25, "details": {"mid": 187.94, "upper": 211.06, "lower": 164.82}}
+{"ts": 1747180800, "iso": "2025-05-14T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "BUY", "price": 135.00, "details": {"sma20": 111.79, "sma50": 111.54}}
+{"ts": 1747353600, "iso": "2025-05-16T00:00:00Z", "symbol": "AMZN", "strategy": "MA", "side": "BUY", "price": 205.59, "details": {"sma20": 191.13, "sma50": 190.45}}
+{"ts": 1747353600, "iso": "2025-05-16T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 135.06, "details": {"mid": 114.99, "upper": 137.19, "lower": 92.80}}
+{"ts": 1747612800, "iso": "2025-05-19T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "BUY", "price": 165.76, "details": {"sma20": 159.19, "sma50": 158.30}}
+{"ts": 1747785600, "iso": "2025-05-21T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 131.47, "details": {"rsi": 65.79, "prev_rsi": 70.70}}
+{"ts": 1747958400, "iso": "2025-05-23T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 444.91, "details": {"rsi": 67.06, "prev_rsi": 72.24}}
+{"ts": 1748390400, "iso": "2025-05-28T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 452.01, "details": {"rsi": 68.48, "prev_rsi": 71.93}}
+{"ts": 1748563200, "iso": "2025-05-30T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 134.79, "details": {"rsi": 63.06, "prev_rsi": 70.67}}
+{"ts": 1749081600, "iso": "2025-06-05T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "BUY", "price": 199.51, "details": {"sma20": 202.79, "sma50": 202.73}}
+{"ts": 1749513600, "iso": "2025-06-10T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 465.41, "details": {"mid": 454.13, "upper": 467.70, "lower": 440.56}}
+{"ts": 1749600000, "iso": "2025-06-11T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 213.20, "details": {"mid": 207.34, "upper": 216.47, "lower": 198.20}}
+{"ts": 1749600000, "iso": "2025-06-11T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 176.73, "details": {"mid": 169.23, "upper": 177.64, "lower": 160.82}}
+{"ts": 1749772800, "iso": "2025-06-13T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 469.40, "details": {"mid": 457.73, "upper": 473.31, "lower": 442.16}}
+{"ts": 1750118400, "iso": "2025-06-17T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "SELL", "price": 194.55, "details": {"sma20": 199.48, "sma50": 200.23}}
+{"ts": 1750377600, "iso": "2025-06-20T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 471.82, "details": {"rsi": 69.05, "prev_rsi": 73.52}}
+{"ts": 1750809600, "iso": "2025-06-25T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 486.51, "details": {"mid": 467.30, "upper": 486.87, "lower": 447.73}}
+{"ts": 1750982400, "iso": "2025-06-27T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 490.14, "details": {"mid": 471.12, "upper": 492.60, "lower": 449.64}}
+{"ts": 1751241600, "iso": "2025-06-30T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 219.39, "details": {"mid": 213.02, "upper": 221.97, "lower": 204.07}}
+{"ts": 1751328000, "iso": "2025-07-01T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 486.29, "details": {"rsi": 69.42, "prev_rsi": 77.77}}
+{"ts": 1751328000, "iso": "2025-07-01T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 152.93, "details": {"rsi": 65.82, "prev_rsi": 76.81}}
+{"ts": 1751328000, "iso": "2025-07-01T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 152.93, "details": {"mid": 146.13, "upper": 157.37, "lower": 134.89}}
+{"ts": 1751846400, "iso": "2025-07-07T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 208.78, "details": {"mid": 201.30, "upper": 211.12, "lower": 191.47}}
+{"ts": 1751846400, "iso": "2025-07-07T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 157.85, "details": {"rsi": 69.19, "prev_rsi": 71.60}}
+{"ts": 1751932800, "iso": "2025-07-08T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 490.81, "details": {"rsi": 69.48, "prev_rsi": 71.15}}
+{"ts": 1752192000, "iso": "2025-07-11T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "BUY", "price": 209.98, "details": {"sma20": 203.18, "sma50": 202.76}}
+{"ts": 1753142400, "iso": "2025-07-22T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 499.36, "details": {"rsi": 65.03, "prev_rsi": 73.54}}
+{"ts": 1753142400, "iso": "2025-07-22T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 166.62, "details": {"rsi": 64.75, "prev_rsi": 75.45}}
+{"ts": 1753228800, "iso": "2025-07-23T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 189.57, "details": {"mid": 179.64, "upper": 190.66, "lower": 168.63}}
+{"ts": 1753401600, "iso": "2025-07-25T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 231.44, "details": {"mid": 224.65, "upper": 231.95, "lower": 217.36}}
+{"ts": 1753660800, "iso": "2025-07-28T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 506.51, "details": {"rsi": 69.62, "prev_rsi": 71.83}}
+{"ts": 1753920000, "iso": "2025-07-31T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 191.23, "details": {"rsi": 63.66, "prev_rsi": 75.90}}
+{"ts": 1754006400, "iso": "2025-08-01T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 517.98, "details": {"rsi": 68.54, "prev_rsi": 81.74}}
+{"ts": 1754006400, "iso": "2025-08-01T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 517.98, "details": {"mid": 503.07, "upper": 519.54, "lower": 486.61}}
+{"ts": 1754006400, "iso": "2025-08-01T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 173.30, "details": {"rsi": 62.27, "prev_rsi": 71.11}}
+{"ts": 1754352000, "iso": "2025-08-05T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 213.75, "details": {"mid": 225.60, "upper": 237.93, "lower": 213.27}}
+{"ts": 1754352000, "iso": "2025-08-05T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 521.58, "details": {"rsi": 65.57, "prev_rsi": 74.08}}
+{"ts": 1754352000, "iso": "2025-08-05T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 521.58, "details": {"mid": 506.49, "upper": 525.88, "lower": 487.09}}
+{"ts": 1754438400, "iso": "2025-08-06T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 212.06, "details": {"mid": 209.09, "upper": 216.39, "lower": 201.79}}
+{"ts": 1755043200, "iso": "2025-08-13T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 201.26, "details": {"rsi": 69.60, "prev_rsi": 73.05}}
+{"ts": 1755129600, "iso": "2025-08-14T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 231.75, "details": {"mid": 214.65, "upper": 233.72, "lower": 195.58}}
+{"ts": 1755475200, "iso": "2025-08-18T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 229.87, "details": {"rsi": 69.74, "prev_rsi": 71.15}}
+{"ts": 1755561600, "iso": "2025-08-19T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 200.87, "details": {"rsi": 65.25, "prev_rsi": 70.58}}
+{"ts": 1756166400, "iso": "2025-08-26T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 206.42, "details": {"rsi": 68.11, "prev_rsi": 71.47}}
+{"ts": 1756771200, "iso": "2025-09-02T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 210.61, "details": {"mid": 202.84, "upper": 212.88, "lower": 192.81}}
+{"ts": 1756944000, "iso": "2025-09-04T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 171.24, "details": {"mid": 178.03, "upper": 186.23, "lower": 169.83}}
+{"ts": 1757030400, "iso": "2025-09-05T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 232.33, "details": {"mid": 227.59, "upper": 235.52, "lower": 219.67}}
+{"ts": 1757289600, "iso": "2025-09-08T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 236.82, "details": {"rsi": 67.00, "prev_rsi": 71.01}}
+{"ts": 1757289600, "iso": "2025-09-08T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 236.82, "details": {"mid": 230.56, "upper": 239.13, "lower": 222.00}}
+{"ts": 1757289600, "iso": "2025-09-08T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 233.43, "details": {"mid": 210.00, "upper": 233.50, "lower": 186.49}}
+{"ts": 1757289600, "iso": "2025-09-08T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 167.90, "details": {"mid": 176.63, "upper": 186.69, "lower": 166.56}}
+{"ts": 1757376000, "iso": "2025-09-09T00:00:00Z", "symbol": "MSFT", "strategy": "MA", "side": "SELL", "price": 493.39, "details": {"sma20": 503.38, "sma50": 504.03}}
+{"ts": 1757462400, "iso": "2025-09-10T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 230.33, "details": {"mid": 229.54, "upper": 237.61, "lower": 221.47}}
+{"ts": 1757462400, "iso": "2025-09-10T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 238.55, "details": {"mid": 213.73, "upper": 241.98, "lower": 185.47}}
+{"ts": 1758067200, "iso": "2025-09-17T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "SELL", "price": 169.88, "details": {"sma20": 174.59, "sma50": 174.60}}
+{"ts": 1758499200, "iso": "2025-09-22T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 509.27, "details": {"mid": 501.20, "upper": 512.74, "lower": 489.65}}
+{"ts": 1758672000, "iso": "2025-09-24T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 251.19, "details": {"rsi": 68.92, "prev_rsi": 72.32}}
+{"ts": 1758672000, "iso": "2025-09-24T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 251.19, "details": {"mid": 237.24, "upper": 253.12, "lower": 221.36}}
+{"ts": 1758758400, "iso": "2025-09-25T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 245.15, "details": {"rsi": 67.79, "prev_rsi": 70.29}}
+{"ts": 1758844800, "iso": "2025-09-26T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 254.33, "details": {"rsi": 69.69, "prev_rsi": 71.98}}
+{"ts": 1758844800, "iso": "2025-09-26T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 219.78, "details": {"mid": 228.86, "upper": 239.93, "lower": 217.78}}
+{"ts": 1759276800, "iso": "2025-10-01T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 186.79, "details": {"mid": 176.40, "upper": 186.97, "lower": 165.82}}
+{"ts": 1759449600, "iso": "2025-10-03T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "BUY", "price": 187.17, "details": {"sma20": 178.29, "sma50": 177.67}}
+{"ts": 1759708800, "iso": "2025-10-06T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 255.55, "details": {"rsi": 68.24, "prev_rsi": 71.05}}
+{"ts": 1759708800, "iso": "2025-10-06T00:00:00Z", "symbol": "AMZN", "strategy": "MA", "side": "SELL", "price": 220.90, "details": {"sma20": 225.91, "sma50": 226.39}}
+{"ts": 1759795200, "iso": "2025-10-07T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 518.70, "details": {"mid": 507.95, "upper": 521.31, "lower": 494.58}}
+{"ts": 1759881600, "iso": "2025-10-08T00:00:00Z", "symbol": "MSFT", "strategy": "MA", "side": "BUY", "price": 519.56, "details": {"sma20": 509.16, "sma50": 508.29}}
+{"ts": 1760313600, "iso": "2025-10-13T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 243.52, "details": {"mid": 246.22, "upper": 254.69, "lower": 237.75}}
+{"ts": 1761004800, "iso": "2025-10-21T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 249.81, "details": {"mid": 246.05, "upper": 254.75, "lower": 237.36}}
+{"ts": 1761609600, "iso": "2025-10-28T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 267.81, "details": {"mid": 255.33, "upper": 268.51, "lower": 242.14}}
+{"ts": 1761782400, "iso": "2025-10-30T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 520.46, "details": {"rsi": 54.19, "prev_rsi": 72.35}}
+{"ts": 1761782400, "iso": "2025-10-30T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 520.46, "details": {"mid": 516.47, "upper": 533.76, "lower": 499.17}}
+{"ts": 1761782400, "iso": "2025-10-30T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 202.41, "details": {"rsi": 67.07, "prev_rsi": 73.13}}
+{"ts": 1761782400, "iso": "2025-10-30T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 202.41, "details": {"mid": 187.11, "upper": 202.48, "lower": 171.74}}
+{"ts": 1761868800, "iso": "2025-10-31T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 269.17, "details": {"rsi": 69.07, "prev_rsi": 71.09}}
+{"ts": 1762128000, "iso": "2025-11-03T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 282.98, "details": {"mid": 256.50, "upper": 284.27, "lower": 228.72}}
+{"ts": 1762214400, "iso": "2025-11-04T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "SELL", "price": 249.32, "details": {"rsi": 66.83, "prev_rsi": 71.78}}
+{"ts": 1762214400, "iso": "2025-11-04T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 276.82, "details": {"rsi": 69.23, "prev_rsi": 78.40}}
+{"ts": 1762300800, "iso": "2025-11-05T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 250.20, "details": {"mid": 226.63, "upper": 251.56, "lower": 201.69}}
+{"ts": 1762387200, "iso": "2025-11-06T00:00:00Z", "symbol": "AMZN", "strategy": "MA", "side": "BUY", "price": 243.04, "details": {"sma20": 227.39, "sma50": 227.13}}
+{"ts": 1762473600, "iso": "2025-11-07T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 278.11, "details": {"rsi": 65.23, "prev_rsi": 73.19}}
+{"ts": 1762473600, "iso": "2025-11-07T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 491.82, "details": {"mid": 512.61, "upper": 534.99, "lower": 490.23}}
+{"ts": 1762905600, "iso": "2025-11-12T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 272.52, "details": {"rsi": 67.57, "prev_rsi": 71.68}}
+{"ts": 1762905600, "iso": "2025-11-12T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 285.97, "details": {"rsi": 66.53, "prev_rsi": 72.16}}
+{"ts": 1763510400, "iso": "2025-11-19T00:00:00Z", "symbol": "MSFT", "strategy": "MA", "side": "SELL", "price": 482.21, "details": {"sma20": 507.98, "sma50": 508.91}}
+{"ts": 1763942400, "iso": "2025-11-24T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "BUY", "price": 470.10, "details": {"rsi": 30.16, "prev_rsi": 28.39}}
+{"ts": 1764115200, "iso": "2025-11-26T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 276.59, "details": {"mid": 270.19, "upper": 276.60, "lower": 263.77}}
+{"ts": 1764288000, "iso": "2025-11-28T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 319.35, "details": {"mid": 291.58, "upper": 321.76, "lower": 261.40}}
+{"ts": 1764547200, "iso": "2025-12-01T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 314.07, "details": {"rsi": 68.29, "prev_rsi": 73.51}}
+{"ts": 1764633600, "iso": "2025-12-02T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "SELL", "price": 181.03, "details": {"sma20": 185.86, "sma50": 186.41}}
+{"ts": 1764720000, "iso": "2025-12-03T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 283.16, "details": {"mid": 272.80, "upper": 284.26, "lower": 261.35}}
+{"ts": 1764806400, "iso": "2025-12-04T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 279.73, "details": {"rsi": 63.19, "prev_rsi": 70.48}}
+{"ts": 1764806400, "iso": "2025-12-04T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 316.80, "details": {"rsi": 68.30, "prev_rsi": 70.44}}
+{"ts": 1765152000, "iso": "2025-12-08T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 313.11, "details": {"rsi": 62.47, "prev_rsi": 70.08}}
+{"ts": 1765497600, "iso": "2025-12-12T00:00:00Z", "symbol": "AMZN", "strategy": "MA", "side": "SELL", "price": 226.19, "details": {"sma20": 228.57, "sma50": 229.16}}
+{"ts": 1766016000, "iso": "2025-12-18T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 173.73, "details": {"mid": 179.24, "upper": 186.57, "lower": 171.91}}
+{"ts": 1766534400, "iso": "2025-12-24T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 188.17, "details": {"mid": 180.37, "upper": 189.52, "lower": 171.22}}
+{"ts": 1767744000, "iso": "2026-01-07T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "SELL", "price": 259.43, "details": {"sma20": 271.50, "sma50": 272.01}}
+{"ts": 1767916800, "iso": "2026-01-09T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 258.47, "details": {"mid": 269.63, "upper": 280.90, "lower": 258.36}}
+{"ts": 1768176000, "iso": "2026-01-12T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 246.47, "details": {"mid": 232.49, "upper": 248.23, "lower": 216.74}}
+{"ts": 1768262400, "iso": "2026-01-13T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "BUY", "price": 260.14, "details": {"rsi": 32.45, "prev_rsi": 29.99}}
+{"ts": 1768348800, "iso": "2026-01-14T00:00:00Z", "symbol": "AMZN", "strategy": "MA", "side": "BUY", "price": 236.65, "details": {"sma20": 234.01, "sma50": 233.89}}
+{"ts": 1768348800, "iso": "2026-01-14T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 335.19, "details": {"mid": 315.92, "upper": 336.46, "lower": 295.38}}
+{"ts": 1768435200, "iso": "2026-01-15T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 332.13, "details": {"rsi": 68.39, "prev_rsi": 73.49}}
+{"ts": 1768435200, "iso": "2026-01-15T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "BUY", "price": 186.61, "details": {"sma20": 184.79, "sma50": 184.37}}
+{"ts": 1768521600, "iso": "2026-01-16T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 456.08, "details": {"mid": 474.29, "upper": 493.59, "lower": 455.00}}
+{"ts": 1768953600, "iso": "2026-01-21T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 246.79, "details": {"mid": 262.98, "upper": 279.51, "lower": 246.45}}
+{"ts": 1768953600, "iso": "2026-01-21T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 182.89, "details": {"mid": 185.87, "upper": 191.43, "lower": 180.31}}
+{"ts": 1769040000, "iso": "2026-01-22T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "BUY", "price": 447.43, "details": {"rsi": 33.58, "prev_rsi": 26.02}}
+{"ts": 1769040000, "iso": "2026-01-22T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 447.43, "details": {"mid": 469.09, "upper": 495.93, "lower": 442.24}}
+{"ts": 1769385600, "iso": "2026-01-26T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "BUY", "price": 254.52, "details": {"rsi": 40.33, "prev_rsi": 22.29}}
+{"ts": 1770076800, "iso": "2026-02-03T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 268.54, "details": {"mid": 256.82, "upper": 269.14, "lower": 244.49}}
+{"ts": 1770076800, "iso": "2026-02-03T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 339.05, "details": {"rsi": 63.97, "prev_rsi": 70.05}}
+{"ts": 1770163200, "iso": "2026-02-04T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 410.79, "details": {"mid": 452.52, "upper": 497.30, "lower": 407.74}}
+{"ts": 1770336000, "iso": "2026-02-06T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 277.15, "details": {"mid": 259.25, "upper": 277.71, "lower": 240.79}}
+{"ts": 1770336000, "iso": "2026-02-06T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 397.84, "details": {"mid": 444.25, "upper": 497.74, "lower": 390.76}}
+{"ts": 1770336000, "iso": "2026-02-06T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 184.98, "details": {"mid": 184.24, "upper": 194.50, "lower": 173.99}}
+{"ts": 1770595200, "iso": "2026-02-09T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "BUY", "price": 410.20, "details": {"rsi": 36.10, "prev_rsi": 29.13}}
+{"ts": 1770768000, "iso": "2026-02-11T00:00:00Z", "symbol": "AMZN", "strategy": "MA", "side": "SELL", "price": 204.08, "details": {"sma20": 231.21, "sma50": 231.86}}
+{"ts": 1770940800, "iso": "2026-02-13T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 198.79, "details": {"mid": 227.39, "upper": 258.94, "lower": 195.84}}
+{"ts": 1771372800, "iso": "2026-02-18T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "BUY", "price": 204.79, "details": {"rsi": 31.95, "prev_rsi": 26.68}}
+{"ts": 1771372800, "iso": "2026-02-18T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 302.74, "details": {"mid": 324.94, "upper": 350.22, "lower": 299.66}}
+{"ts": 1771804800, "iso": "2026-02-23T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "BUY", "price": 265.50, "details": {"sma20": 265.14, "sma50": 265.02}}
+{"ts": 1771891200, "iso": "2026-02-24T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "BUY", "price": 386.68, "details": {"rsi": 31.50, "prev_rsi": 27.86}}
+{"ts": 1772064000, "iso": "2026-02-26T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "SELL", "price": 306.78, "details": {"sma20": 318.44, "sma50": 319.29}}
+{"ts": 1772409600, "iso": "2026-03-02T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "SELL", "price": 182.05, "details": {"sma20": 185.12, "sma50": 185.28}}
+{"ts": 1772755200, "iso": "2026-03-06T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "BUY", "price": 177.40, "details": {"sma20": 185.73, "sma50": 185.57}}
+{"ts": 1773100800, "iso": "2026-03-10T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "SELL", "price": 184.34, "details": {"sma20": 185.33, "sma50": 185.36}}
+{"ts": 1773619200, "iso": "2026-03-16T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 252.18, "details": {"mid": 261.93, "upper": 273.83, "lower": 250.04}}
+{"ts": 1773792000, "iso": "2026-03-18T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "SELL", "price": 249.31, "details": {"sma20": 260.73, "sma50": 260.87}}
+{"ts": 1774224000, "iso": "2026-03-23T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 380.72, "details": {"mid": 396.32, "upper": 412.69, "lower": 379.95}}
+{"ts": 1774828800, "iso": "2026-03-30T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 200.95, "details": {"mid": 210.16, "upper": 219.61, "lower": 200.71}}
+{"ts": 1774828800, "iso": "2026-03-30T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 356.82, "details": {"mid": 388.51, "upper": 422.44, "lower": 354.58}}
+{"ts": 1774915200, "iso": "2026-03-31T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "BUY", "price": 287.20, "details": {"rsi": 40.73, "prev_rsi": 24.85}}
+{"ts": 1774915200, "iso": "2026-03-31T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 287.20, "details": {"mid": 297.72, "upper": 319.79, "lower": 275.66}}
+{"ts": 1774915200, "iso": "2026-03-31T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "BUY", "price": 367.97, "details": {"rsi": 36.14, "prev_rsi": 24.80}}
+{"ts": 1774915200, "iso": "2026-03-31T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 174.00, "details": {"mid": 177.88, "upper": 189.16, "lower": 166.60}}
+{"ts": 1775779200, "iso": "2026-04-10T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 259.82, "details": {"mid": 252.64, "upper": 260.61, "lower": 244.67}}
+{"ts": 1776038400, "iso": "2026-04-13T00:00:00Z", "symbol": "AMZN", "strategy": "MA", "side": "BUY", "price": 239.89, "details": {"sma20": 213.81, "sma50": 213.37}}
+{"ts": 1776038400, "iso": "2026-04-13T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 188.88, "details": {"mid": 177.47, "upper": 189.45, "lower": 165.48}}
+{"ts": 1776211200, "iso": "2026-04-15T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 336.70, "details": {"mid": 302.55, "upper": 336.88, "lower": 268.23}}
+{"ts": 1776297600, "iso": "2026-04-16T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 262.73, "details": {"mid": 254.67, "upper": 265.18, "lower": 244.17}}
+{"ts": 1776297600, "iso": "2026-04-16T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 249.70, "details": {"mid": 219.33, "upper": 252.45, "lower": 186.21}}
+{"ts": 1776297600, "iso": "2026-04-16T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 197.90, "details": {"mid": 179.87, "upper": 198.60, "lower": 161.14}}
+{"ts": 1776643200, "iso": "2026-04-20T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 337.00, "details": {"rsi": 68.11, "prev_rsi": 72.64}}
+{"ts": 1776643200, "iso": "2026-04-20T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 415.58, "details": {"rsi": 67.44, "prev_rsi": 71.70}}
+{"ts": 1776643200, "iso": "2026-04-20T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 415.58, "details": {"mid": 379.46, "upper": 418.86, "lower": 340.07}}
+{"ts": 1776729600, "iso": "2026-04-21T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 265.49, "details": {"mid": 257.72, "upper": 271.20, "lower": 244.23}}
+{"ts": 1776729600, "iso": "2026-04-21T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "BUY", "price": 331.88, "details": {"sma20": 309.02, "sma50": 307.72}}
+{"ts": 1776729600, "iso": "2026-04-21T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 199.42, "details": {"rsi": 67.61, "prev_rsi": 71.65}}
+{"ts": 1776816000, "iso": "2026-04-22T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "BUY", "price": 202.04, "details": {"sma20": 185.06, "sma50": 184.01}}
+{"ts": 1776902400, "iso": "2026-04-23T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "BUY", "price": 272.74, "details": {"sma20": 259.83, "sma50": 259.57}}
+{"ts": 1776902400, "iso": "2026-04-23T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 413.27, "details": {"rsi": 59.78, "prev_rsi": 73.10}}
+{"ts": 1777248000, "iso": "2026-04-27T00:00:00Z", "symbol": "MSFT", "strategy": "MA", "side": "BUY", "price": 422.29, "details": {"sma20": 393.02, "sma50": 392.11}}
+{"ts": 1777420800, "iso": "2026-04-29T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 208.77, "details": {"rsi": 65.42, "prev_rsi": 70.99}}
+{"ts": 1777852800, "iso": "2026-05-04T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 276.13, "details": {"mid": 266.58, "upper": 280.17, "lower": 252.99}}
+{"ts": 1777852800, "iso": "2026-05-04T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 382.78, "details": {"mid": 340.76, "upper": 384.16, "lower": 297.36}}
+{"ts": 1778112000, "iso": "2026-05-07T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 286.71, "details": {"mid": 270.88, "upper": 287.30, "lower": 254.46}}
+{"ts": 1778112000, "iso": "2026-05-07T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 397.50, "details": {"mid": 352.91, "upper": 403.47, "lower": 302.34}}
+{"ts": 1778457600, "iso": "2026-05-11T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 292.21, "details": {"mid": 274.20, "upper": 293.06, "lower": 255.34}}
+{"ts": 1778457600, "iso": "2026-05-11T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "SELL", "price": 268.99, "details": {"rsi": 68.80, "prev_rsi": 75.13}}
+{"ts": 1778544000, "iso": "2026-05-12T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 220.28, "details": {"mid": 205.43, "upper": 220.73, "lower": 190.13}}
+{"ts": 1778803200, "iso": "2026-05-15T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "SELL", "price": 224.81, "details": {"rsi": 64.66, "prev_rsi": 76.72}}
+{"ts": 1778803200, "iso": "2026-05-15T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 224.81, "details": {"mid": 209.82, "upper": 231.35, "lower": 188.29}}
+{"ts": 1779148800, "iso": "2026-05-19T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "SELL", "price": 387.18, "details": {"rsi": 62.07, "prev_rsi": 70.30}}
+{"ts": 1780272000, "iso": "2026-06-01T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 305.81, "details": {"rsi": 67.17, "prev_rsi": 79.00}}
+{"ts": 1780358400, "iso": "2026-06-02T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 439.63, "details": {"rsi": 60.22, "prev_rsi": 73.32}}
+{"ts": 1780358400, "iso": "2026-06-02T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 439.63, "details": {"mid": 419.14, "upper": 447.07, "lower": 391.22}}
+{"ts": 1780444800, "iso": "2026-06-03T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 309.76, "details": {"rsi": 65.86, "prev_rsi": 73.72}}
+{"ts": 1780531200, "iso": "2026-06-04T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 253.79, "details": {"mid": 265.38, "upper": 277.90, "lower": 252.85}}
+{"ts": 1780531200, "iso": "2026-06-04T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 371.73, "details": {"mid": 386.37, "upper": 409.92, "lower": 362.81}}
+{"ts": 1780876800, "iso": "2026-06-08T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 208.41, "details": {"mid": 218.31, "upper": 231.77, "lower": 204.86}}
+{"ts": 1780963200, "iso": "2026-06-09T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 244.19, "details": {"mid": 261.51, "upper": 279.47, "lower": 243.54}}
+{"ts": 1781049600, "iso": "2026-06-10T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 291.11, "details": {"mid": 303.90, "upper": 317.59, "lower": 290.22}}
+{"ts": 1781136000, "iso": "2026-06-11T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 241.51, "details": {"mid": 258.68, "upper": 280.20, "lower": 237.17}}
+{"ts": 1781136000, "iso": "2026-06-11T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 204.64, "details": {"mid": 215.73, "upper": 232.10, "lower": 199.35}}
+{"ts": 1781568000, "iso": "2026-06-16T00:00:00Z", "symbol": "AMZN", "strategy": "MA", "side": "SELL", "price": 246.00, "details": {"sma20": 255.40, "sma50": 256.16}}
+{"ts": 1782086400, "iso": "2026-06-22T00:00:00Z", "symbol": "MSFT", "strategy": "MA", "side": "SELL", "price": 365.94, "details": {"sma20": 409.00, "sma50": 410.77}}
+{"ts": 1782172800, "iso": "2026-06-23T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "SELL", "price": 345.91, "details": {"sma20": 367.55, "sma50": 368.17}}
+{"ts": 1782259200, "iso": "2026-06-24T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "SELL", "price": 198.78, "details": {"sma20": 209.38, "sma50": 209.82}}
+{"ts": 1782432000, "iso": "2026-06-26T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 283.32, "details": {"mid": 297.81, "upper": 317.30, "lower": 278.31}}
+{"ts": 1782432000, "iso": "2026-06-26T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "BUY", "price": 371.55, "details": {"rsi": 40.48, "prev_rsi": 28.76}}
+{"ts": 1782691200, "iso": "2026-06-29T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 353.42, "details": {"mid": 359.19, "upper": 380.12, "lower": 338.27}}
+{"ts": 1783382400, "iso": "2026-07-07T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 310.16, "details": {"mid": 294.56, "upper": 312.41, "lower": 276.71}}
+{"ts": 1783468800, "iso": "2026-07-08T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "SELL", "price": 312.88, "details": {"sma20": 295.15, "sma50": 295.37}}
+{"ts": 1783555200, "iso": "2026-07-09T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "BUY", "price": 315.71, "details": {"sma20": 296.43, "sma50": 296.35}}
+{"ts": 1784160000, "iso": "2026-07-16T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 249.89, "details": {"mid": 241.57, "upper": 255.03, "lower": 228.11}}
+{"ts": 1784505600, "iso": "2026-07-20T00:00:00Z", "symbol": "AAPL", "strategy": "RSI", "side": "SELL", "price": 326.06, "details": {"rsi": 63.88, "prev_rsi": 71.66}}
+{"ts": 1785110400, "iso": "2026-07-27T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 326.35, "details": {"mid": 351.42, "upper": 380.45, "lower": 322.39}}
+{"ts": 1785196800, "iso": "2026-07-28T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 230.86, "details": {"mid": 243.31, "upper": 256.44, "lower": 230.18}}
+{"ts": 1785369600, "iso": "2026-07-30T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 235.50, "details": {"mid": 242.41, "upper": 257.63, "lower": 227.20}}
+{"ts": 1785369600, "iso": "2026-07-30T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 194.82, "details": {"mid": 202.77, "upper": 215.95, "lower": 189.60}}
+{"ts": 1785715200, "iso": "2026-08-03T00:00:00Z", "symbol": "MSFT", "strategy": "MA", "side": "BUY", "price": 485.80, "details": {"sma20": 400.38, "sma50": 399.21}}
+{"ts": 1785801600, "iso": "2026-08-04T00:00:00Z", "symbol": "AMZN", "strategy": "MA", "side": "BUY", "price": 277.42, "details": {"sma20": 247.42, "sma50": 247.19}}
+{"ts": 1785801600, "iso": "2026-08-04T00:00:00Z", "symbol": "AMZN", "strategy": "RSI", "side": "SELL", "price": 277.42, "details": {"rsi": 67.04, "prev_rsi": 72.23}}
+{"ts": 1785888000, "iso": "2026-08-05T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 272.65, "details": {"mid": 248.87, "upper": 280.58, "lower": 217.17}}
+{"ts": 1785888000, "iso": "2026-08-05T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 485.61, "details": {"mid": 410.75, "upper": 487.36, "lower": 334.13}}
+{"ts": 1785974400, "iso": "2026-08-06T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "BUY", "price": 218.75, "details": {"sma20": 205.94, "sma50": 205.59}}
+{"ts": 1785974400, "iso": "2026-08-06T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 218.75, "details": {"mid": 205.94, "upper": 220.92, "lower": 190.95}}
+{"ts": 1786320000, "iso": "2026-08-10T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 217.31, "details": {"mid": 207.29, "upper": 224.62, "lower": 189.95}}
+{"ts": 1786924800, "iso": "2026-08-17T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 478.52, "details": {"rsi": 62.20, "prev_rsi": 70.92}}
+{"ts": 1787702400, "iso": "2026-08-26T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "SELL", "price": 313.21, "details": {"sma20": 309.93, "sma50": 310.78}}
+{"ts": 1787788800, "iso": "2026-08-27T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "BUY", "price": 340.43, "details": {"sma20": 350.52, "sma50": 349.90}}
+{"ts": 1788134400, "iso": "2026-08-31T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 316.61, "details": {"mid": 310.24, "upper": 318.97, "lower": 301.52}}
+{"ts": 1788134400, "iso": "2026-08-31T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "SELL", "price": 339.13, "details": {"sma20": 348.34, "sma50": 348.98}}
+{"ts": 1788134400, "iso": "2026-08-31T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 506.31, "details": {"rsi": 68.67, "prev_rsi": 73.53}}
+{"ts": 1788134400, "iso": "2026-08-31T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 506.31, "details": {"mid": 492.82, "upper": 511.96, "lower": 473.69}}
+{"ts": 1788480000, "iso": "2026-09-04T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 319.73, "details": {"mid": 312.90, "upper": 327.43, "lower": 298.38}}
+{"ts": 1788998400, "iso": "2026-09-10T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 332.60, "details": {"mid": 341.27, "upper": 350.75, "lower": 331.79}}
+{"ts": 1789344000, "iso": "2026-09-14T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 332.83, "details": {"mid": 317.74, "upper": 333.36, "lower": 302.12}}
+{"ts": 1789430400, "iso": "2026-09-15T00:00:00Z", "symbol": "AAPL", "strategy": "MA", "side": "BUY", "price": 331.09, "details": {"sma20": 319.03, "sma50": 318.46}}
+{"ts": 1789603200, "iso": "2026-09-17T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 251.19, "details": {"mid": 256.45, "upper": 266.04, "lower": 246.87}}
+{"ts": 1790035200, "iso": "2026-09-22T00:00:00Z", "symbol": "AMZN", "strategy": "MA", "side": "SELL", "price": 254.98, "details": {"sma20": 255.77, "sma50": 256.26}}
+{"ts": 1790035200, "iso": "2026-09-22T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "SELL", "price": 351.16, "details": {"mid": 342.36, "upper": 354.89, "lower": 329.84}}
+{"ts": 1790553600, "iso": "2026-09-28T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 508.24, "details": {"mid": 498.86, "upper": 512.12, "lower": 485.61}}
+{"ts": 1791244800, "iso": "2026-10-06T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "SELL", "price": 239.24, "details": {"mid": 224.88, "upper": 240.23, "lower": 209.52}}
+{"ts": 1791331200, "iso": "2026-10-07T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 528.74, "details": {"mid": 505.64, "upper": 529.38, "lower": 481.90}}
+{"ts": 1791417600, "iso": "2026-10-08T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 254.06, "details": {"mid": 251.74, "upper": 259.71, "lower": 243.76}}
+{"ts": 1791763200, "iso": "2026-10-12T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "SELL", "price": 259.53, "details": {"mid": 252.32, "upper": 261.88, "lower": 242.75}}
+{"ts": 1791763200, "iso": "2026-10-12T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "BUY", "price": 352.72, "details": {"sma20": 346.09, "sma50": 346.08}}
+{"ts": 1791849600, "iso": "2026-10-13T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 542.40, "details": {"mid": 513.21, "upper": 544.39, "lower": 482.03}}
+{"ts": 1791936000, "iso": "2026-10-14T00:00:00Z", "symbol": "MSFT", "strategy": "RSI", "side": "SELL", "price": 532.66, "details": {"rsi": 62.49, "prev_rsi": 70.78}}
+{"ts": 1792368000, "iso": "2026-10-19T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 217.09, "details": {"mid": 227.66, "upper": 240.99, "lower": 214.34}}
+{"ts": 1792972800, "iso": "2026-10-26T00:00:00Z", "symbol": "GOOGL", "strategy": "MA", "side": "SELL", "price": 316.80, "details": {"sma20": 341.79, "sma50": 342.30}}
+{"ts": 1793059200, "iso": "2026-10-27T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "BUY", "price": 320.58, "details": {"rsi": 33.96, "prev_rsi": 29.55}}
+{"ts": 1793059200, "iso": "2026-10-27T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 320.58, "details": {"mid": 340.77, "upper": 363.27, "lower": 318.27}}
+{"ts": 1793145600, "iso": "2026-10-28T00:00:00Z", "symbol": "AMZN", "strategy": "MA", "side": "BUY", "price": 254.60, "details": {"sma20": 255.17, "sma50": 255.12}}
+{"ts": 1793318400, "iso": "2026-10-30T00:00:00Z", "symbol": "NVDA", "strategy": "MA", "side": "SELL", "price": 204.64, "details": {"sma20": 221.46, "sma50": 221.68}}
+{"ts": 1793577600, "iso": "2026-11-02T00:00:00Z", "symbol": "AMZN", "strategy": "BB", "side": "BUY", "price": 245.63, "details": {"mid": 254.10, "upper": 266.99, "lower": 241.22}}
+{"ts": 1793664000, "iso": "2026-11-03T00:00:00Z", "symbol": "GOOGL", "strategy": "BB", "side": "BUY", "price": 280.03, "details": {"mid": 327.15, "upper": 378.98, "lower": 275.32}}
+{"ts": 1793664000, "iso": "2026-11-03T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 519.99, "details": {"mid": 528.64, "upper": 544.74, "lower": 512.54}}
+{"ts": 1793750400, "iso": "2026-11-04T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "BUY", "price": 349.24, "details": {"mid": 342.65, "upper": 351.15, "lower": 334.15}}
+{"ts": 1793750400, "iso": "2026-11-04T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "BUY", "price": 288.93, "details": {"rsi": 30.22, "prev_rsi": 22.16}}
+{"ts": 1793836800, "iso": "2026-11-05T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "SELL", "price": 534.90, "details": {"mid": 530.61, "upper": 550.04, "lower": 511.17}}
+{"ts": 1793923200, "iso": "2026-11-06T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "BUY", "price": 186.64, "details": {"rsi": 30.77, "prev_rsi": 25.40}}
+{"ts": 1794182400, "iso": "2026-11-09T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "BUY", "price": 288.15, "details": {"rsi": 32.88, "prev_rsi": 29.92}}
+{"ts": 1794355200, "iso": "2026-11-11T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 173.73, "details": {"mid": 203.80, "upper": 236.13, "lower": 171.48}}
+{"ts": 1794441600, "iso": "2026-11-12T00:00:00Z", "symbol": "AAPL", "strategy": "BB", "side": "SELL", "price": 354.88, "details": {"mid": 345.26, "upper": 356.00, "lower": 334.52}}
+{"ts": 1795392000, "iso": "2026-11-23T00:00:00Z", "symbol": "GOOGL", "strategy": "RSI", "side": "BUY", "price": 282.10, "details": {"rsi": 41.04, "prev_rsi": 27.78}}
+{"ts": 1795392000, "iso": "2026-11-23T00:00:00Z", "symbol": "MSFT", "strategy": "BB", "side": "BUY", "price": 492.50, "details": {"mid": 520.09, "upper": 553.60, "lower": 486.57}}
+{"ts": 1795392000, "iso": "2026-11-23T00:00:00Z", "symbol": "NVDA", "strategy": "RSI", "side": "BUY", "price": 165.05, "details": {"rsi": 42.87, "prev_rsi": 15.05}}
+{"ts": 1795392000, "iso": "2026-11-23T00:00:00Z", "symbol": "NVDA", "strategy": "BB", "side": "BUY", "price": 165.05, "details": {"mid": 178.91, "upper": 230.04, "lower": 127.78}}
+{"ts": 1795478400, "iso": "2026-11-24T00:00:00Z", "symbol": "MSFT", "strategy": "MA", "side": "SELL", "price": 496.13, "details": {"sma20": 518.38, "sma50": 518.63}}

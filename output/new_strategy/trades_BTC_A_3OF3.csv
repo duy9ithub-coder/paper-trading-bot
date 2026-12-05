@@ -1,0 +1,2 @@
+mode,strategy,entry_ts,entry_price,exit_ts,exit_price,qty,pnl,reason
+BTC-A_3OF3,ENSEMBLE,1793293200,81269.56,1793296800,80891.82,0.492189,-265.73,regime-break

@@ -1,0 +1,23 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+server/.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node.js and generated frontend build
+node_modules/
+dashboard/node_modules/
+dashboard/dist/
+
+# Compiled Java classes
+*.class
+java/classes/
+
+# Local logs
+*.log

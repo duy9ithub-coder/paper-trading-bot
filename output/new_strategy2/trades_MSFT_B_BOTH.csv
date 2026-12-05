@@ -1,0 +1,2 @@
+mode,strategy,entry_ts,entry_price,exit_ts,exit_price,qty,pnl,reason
+MSFT-B_BOTH,SMA_CORE,1785888000,494.47,1793664000,508.03,80.894352,1015.56,donchian-exit

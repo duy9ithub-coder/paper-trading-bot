@@ -1,0 +1,3 @@
+mode,strategy,entry_ts,entry_price,exit_ts,exit_price,qty,pnl,reason
+NVDA-A_3OF3,ENSEMBLE,1770768000,192.0,1770940800,182.4,208.332574,-2078.0,stop-loss
+NVDA-A_3OF3,ENSEMBLE,1785974400,221.28,1787529600,215.29,177.008203,-1138.14,macd-cross-down
